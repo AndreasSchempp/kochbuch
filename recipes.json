@@ -1,0 +1,419 @@
+[
+{
+  "id": 1,
+  "title": "Baked Feta mit Tomaten und Zucchini",
+  "src": "Ohne Quelle",
+  "diet": "Vegetarisch",
+  "time": 35,
+  "kcal": 609,
+  "ing": [
+    {"q": 0.5, "u": "Stk", "n": "Zucchini", "c": "gem", "pl": [["Zucchini", 1]]},
+    {"q": 200, "u": "g", "n": "Kirschtomaten", "c": "gem", "pl": [["Tomate", 1]]},
+    {"q": 1, "u": "Zehe", "n": "Knoblauch", "c": "gem", "pl": [["Knoblauch", 1]]},
+    {"q": 100, "u": "g", "n": "Feta", "c": "mil"},
+    {"q": 0.5, "u": "EL", "n": "Olivenöl", "c": "oel", "vorrat": true},
+    {"q": 0.5, "u": "TL", "n": "Italienische Kräuter", "c": "oel", "vorrat": true, "pl": [["Kräuter (gemischt)", 0.25]]},
+    {"q": null, "n": "Salz", "c": "oel", "vorrat": true},
+    {"q": null, "n": "Pfeffer", "c": "oel", "vorrat": true, "pl": [["Pfeffer", 0.25]]},
+    {"q": 500, "u": "g", "n": "Gnocchi", "c": "nud"}
+  ],
+  "steps": [
+    {"t": "Ofen auf 200 °C Ober-/Unterhitze vorheizen.", "w": "Das Gemüse soll sofort Hitze bekommen, damit es röstet statt Wasser zu ziehen."},
+    {"t": "Zucchini in Halbmonde schneiden, Tomaten waschen, Knoblauch fein hacken.", "w": "Gleich große Stücke garen gleichzeitig."},
+    {"t": "Gemüse, Knoblauch, Olivenöl, Kräuter, Salz und Pfeffer in einer Auflaufform mischen.", "w": "Mit Öl überzogen brennt nichts an, und die Kräuter ziehen ins Gemüse."},
+    {"t": "Den Feta am Stück in die Mitte legen.", "w": "Am Stück bleibt er cremig, in Stücken würde er austrocknen."},
+    {"t": "20–25 Minuten backen, bis der Feta weich ist und die Tomaten aufplatzen.", "w": "Die geplatzten Tomaten liefern den Saft für die Sauce."},
+    {"t": "Gnocchi kurz vor Ende der Backzeit in Salzwasser garen und abgießen, sobald sie oben schwimmen.", "w": "Schwimmende Gnocchi sind gar, länger kochen macht sie matschig."},
+    {"t": "Den Feta mit einer Gabel zerdrücken und mit Gemüse und Saft zur Sauce verrühren.", "w": "Der Tomatensaft macht den Feta cremig, ganz ohne Sahne."},
+    {"t": "Gnocchi unterheben und servieren."}
+  ],
+  "up": [
+    {"t": "Schale und Saft einer halben Zitrone am Ende darüber – bringt Frische in die cremige Sauce.", "ing": [{"q": 0.5, "u": "Stk", "n": "Zitrone", "c": "gem"}]},
+    {"t": "Chiliflocken zu Beginn mit ins Gemüse geben für leichte Schärfe.", "ing": [{"q": 1, "u": "TL", "n": "Chiliflocken", "c": "oel"}]},
+    {"t": "Für Gäste: geröstete Pinienkerne und frisches Basilikum darüber.", "ing": [{"q": 20, "u": "g", "n": "Pinienkerne", "c": "nus"}, {"q": 15, "u": "g", "n": "Basilikum", "c": "kra"}]}
+  ],
+  "kcalCard": true,
+  "nut": {"p": 20, "c": 91, "f": 16, "fi": 7},
+  "fam": "tomate",
+  "tags": ["pasta", "ofen"]
+},
+{
+  "id": 2,
+  "title": "Lemony Rocket Farfalle",
+  "src": "Jamie Oliver",
+  "diet": "Vegetarisch",
+  "time": 15,
+  "kcal": 473,
+  "ing": [
+    {"q": 160, "u": "g", "n": "Farfalle", "c": "nud"},
+    {"q": 33, "u": "g", "n": "Pistazien", "c": "nus", "pl": [["Pistazie", 1]]},
+    {"q": 33, "u": "g", "n": "Parmesan", "c": "mil"},
+    {"q": 0.6667, "u": "Stk", "n": "Zitrone", "c": "gem", "note": "Schale und Saft", "pl": [["Zitrone", 1]]},
+    {"q": 40, "u": "g", "n": "Rucola", "c": "gem", "pl": [["Rucola", 1]]},
+    {"q": null, "n": "Olivenöl", "c": "oel", "vorrat": true},
+    {"q": null, "n": "Salz", "c": "oel", "vorrat": true}
+  ],
+  "steps": [
+    {"t": "Farfalle in reichlich Salzwasser nach Packungsanweisung kochen, eine Tasse Kochwasser abschöpfen.", "w": "Die Stärke im Nudelwasser bindet später die Sauce."},
+    {"t": "Pistazien grob hacken.", "w": "Grob gehackt bleiben sie knackig und gehen im Pesto nicht unter."},
+    {"t": "Den Großteil des Rucolas mit Parmesan, Zitronenschale, Zitronensaft, Olivenöl und einem Schluck Nudelwasser fein pürieren.", "w": "Roh püriert bleibt die Sauce leuchtend grün und pfeffrig, Kochen würde sie matt machen."},
+    {"t": "Pasta abgießen und mit der Sauce vermischen.", "w": "Die heiße Pasta nimmt die Sauce auf, bei Bedarf mit Nudelwasser lockern."},
+    {"t": "Restlichen Rucola und die Pistazien unterheben.", "w": "Frischer Rucola obendrauf sorgt für Biss und Pfeffernote."},
+    {"t": "Mit Parmesan und einem Schuss Olivenöl servieren."}
+  ],
+  "up": [
+    {"t": "Extra Zitronenabrieb zum Servieren.", "ing": [{"q": 1, "u": "Stk", "n": "Zitrone", "c": "gem"}]},
+    {"t": "Chiliflocken ins Pesto mixen.", "ing": [{"q": 1, "u": "TL", "n": "Chiliflocken", "c": "oel"}]},
+    {"t": "Für Gäste: einen Klecks Burrata auf jeden Teller.", "ing": [{"q": 125, "u": "g", "n": "Burrata", "c": "mil"}]}
+  ],
+  "kcalCard": true,
+  "nut": {"p": 18, "c": 57, "f": 19, "fi": 4},
+  "fam": "gemuese",
+  "tags": ["pasta"]
+},
+{
+  "id": 3,
+  "title": "Speedy Tuna Pasta",
+  "src": "Jamie Oliver",
+  "diet": "Fisch",
+  "time": 14,
+  "kcal": 480,
+  "ing": [
+    {"q": 150, "u": "g", "n": "Spaghetti", "c": "nud"},
+    {"q": 1, "u": "Stk", "n": "Rote Chili", "c": "gem", "pl": [["Chili", 1]]},
+    {"q": 150, "u": "g", "n": "Thunfischsteak", "c": "fle"},
+    {"q": 160, "u": "g", "n": "Kirschtomaten", "c": "gem", "note": "bunt", "pl": [["Tomate", 1]]},
+    {"q": 15, "u": "g", "n": "Basilikum", "c": "kra", "pl": [["Basilikum", 0.25]]},
+    {"q": 2, "u": "EL", "n": "Olivenöl", "c": "oel", "note": "nativ extra", "vorrat": true},
+    {"q": 1, "u": "EL", "n": "Rotweinessig", "c": "oel", "vorrat": true},
+    {"q": null, "n": "Salz", "c": "oel", "vorrat": true},
+    {"q": null, "n": "Pfeffer", "c": "oel", "vorrat": true, "pl": [["Pfeffer", 0.25]]}
+  ],
+  "steps": [
+    {"t": "Spaghetti in Salzwasser kochen, etwas Kochwasser aufheben.", "w": "Das stärkehaltige Wasser macht die Sauce später cremig."},
+    {"t": "Chili fein hacken, Tomaten und Thunfisch in Stücke schneiden, die meisten Basilikumblätter grob schneiden und alles in eine Servierschüssel geben.", "w": "Kleine Stücke garen allein durch die heiße Pasta. Den Thunfisch in sehr frischer Qualität kaufen."},
+    {"t": "Olivenöl, Essig, Salz und Pfeffer dazugeben.", "w": "Der Essig würzt und gart den Fisch leicht an."},
+    {"t": "Die Pasta mit etwas Kochwasser unterheben, bis alles cremig ist.", "w": "Stärke bindet Öl und Tomatensaft zu einer Sauce."},
+    {"t": "Restliches Basilikum darüber, mit Olivenöl beträufeln."}
+  ],
+  "up": [
+    {"t": "Eine Handvoll Kapern zu den Tomaten.", "ing": [{"q": 1, "u": "EL", "n": "Kapern", "c": "kon"}]},
+    {"t": "Abrieb einer Zitrone zum Schluss.", "ing": [{"q": 1, "u": "Stk", "n": "Zitrone", "c": "gem"}]},
+    {"t": "Für Gäste: Thunfisch kurz scharf anbraten und in Scheiben auflegen.", "ing": []}
+  ],
+  "kcalCard": false,
+  "nut": {"p": 28, "c": 56, "f": 14, "fi": 3},
+  "fam": "fisch",
+  "tags": ["pasta"]
+},
+{
+  "id": 4,
+  "title": "Orangen-Wildreis mit Brokkolini",
+  "src": "HelloFresh",
+  "diet": "Vegetarisch",
+  "time": 40,
+  "kcal": 580,
+  "ing": [
+    {"q": 150, "u": "g", "n": "Basmati-Wildreis-Mischung", "c": "nud", "pl": [["Wildreis", 1]]},
+    {"q": 2, "u": "Stk", "n": "Orange", "c": "gem", "pl": [["Orange", 1]]},
+    {"q": 1, "u": "Stk", "n": "Gurke", "c": "gem", "pl": [["Gurke", 1]]},
+    {"q": 20, "u": "g", "n": "Getrocknete Aprikosen", "c": "nus", "pl": [["Aprikose", 1]]},
+    {"q": 2, "u": "Stk", "n": "Frühlingszwiebel", "c": "gem", "pl": [["Frühlingszwiebel", 1]]},
+    {"q": 20, "u": "g", "n": "Erdnüsse (ungesalzen)", "c": "nus", "pl": [["Erdnuss", 1]]},
+    {"q": 15, "u": "g", "n": "Ingwer", "c": "gem", "pl": [["Ingwer", 0.25]]},
+    {"q": 1, "u": "Zehe", "n": "Knoblauch", "c": "gem", "pl": [["Knoblauch", 1]]},
+    {"q": 20, "u": "ml", "n": "Sesamöl", "c": "oel", "vorrat": true},
+    {"q": 10, "u": "ml", "n": "Agavendicksaft", "c": "son", "vorrat": true},
+    {"q": 25, "u": "ml", "n": "Sojasauce", "c": "son", "vorrat": true},
+    {"q": 200, "u": "g", "n": "Brokkolini", "c": "gem", "pl": [["Brokkoli", 1]]},
+    {"q": null, "n": "Weißweinessig", "c": "oel", "vorrat": true},
+    {"q": null, "n": "Salz", "c": "oel", "vorrat": true},
+    {"q": null, "n": "Pfeffer", "c": "oel", "vorrat": true, "pl": [["Pfeffer", 0.25]]},
+    {"q": null, "n": "Wasser", "c": "oel", "nobuy": true}
+  ],
+  "steps": [
+    {"t": "Orangenschale abreiben, dann den Saft auspressen.", "w": "Die Aromaöle sitzen in der Schale, abreiben geht bei ganzer Frucht am besten."},
+    {"t": "Wildreis in einer Mischung aus Orangensaft und Wasser 10 Minuten köcheln, dann 10 Minuten zugedeckt ziehen lassen.", "w": "Der Saft gibt Aroma, das Ziehen gart den Reis schonend fertig."},
+    {"t": "Gurke würfeln, Aprikosen und Erdnüsse hacken, Frühlingszwiebeln in Weiß und Grün trennen.", "w": "So kommen Weiß und Grün an unterschiedlicher Stelle ins Gericht."},
+    {"t": "Dressing aus Knoblauch, Ingwer, Sesamöl, Agavendicksaft, Sojasauce, Wasser und Essig anrühren.", "w": "Süß, salzig und sauer im Gleichgewicht trägt den ganzen Reis."},
+    {"t": "Brokkolini anschwitzen, mit etwas Wasser dampfgaren und mit dem Dressing ablöschen.", "w": "Anbraten gibt Röstaromen, Dampf gart durch, ohne zu verkochen."},
+    {"t": "Reis mit Orangenschale, Frühlingszwiebel-Weiß, Gurke, Aprikosen, Erdnüssen und Dressing vermengen."},
+    {"t": "Mit Brokkolini und Frühlingszwiebel-Grün anrichten."}
+  ],
+  "up": [
+    {"t": "Zerbröselten Feta oder Ziegenfrischkäse darüber.", "ing": [{"q": 80, "u": "g", "n": "Feta", "c": "mil"}]},
+    {"t": "Frische Minze oder Koriander am Schluss.", "ing": [{"q": 15, "u": "g", "n": "Minze", "c": "kra"}]},
+    {"t": "Für Gäste: Granatapfelkerne für Farbe und Säure.", "ing": [{"q": 1, "u": "Stk", "n": "Granatapfel", "c": "gem"}]}
+  ],
+  "kcalCard": false,
+  "nut": {"p": 18, "c": 88, "f": 16, "fi": 9},
+  "fam": "gemuese",
+  "tags": ["reis", "asiatisch"]
+},
+{
+  "id": 5,
+  "title": "Thai-Bowl mit Kokos-Erdnuss-Soße, Brokkoli & Pak Choi",
+  "src": "HelloFresh",
+  "diet": "Vegetarisch",
+  "time": 35,
+  "kcal": 750,
+  "ing": [
+    {"q": 150, "u": "g", "n": "Basmatireis", "c": "nud"},
+    {"q": 300, "u": "ml", "n": "Wasser", "c": "oel", "nobuy": true},
+    {"q": null, "n": "Salz", "c": "oel", "vorrat": true},
+    {"q": 1, "u": "Stk", "n": "Brokkoli", "c": "gem", "pl": [["Brokkoli", 1]]},
+    {"q": 1, "u": "Stk", "n": "Baby Pak Choi", "c": "gem", "pl": [["Pak Choi", 1]]},
+    {"q": 1, "u": "Stk", "n": "Spitzpaprika", "c": "gem", "pl": [["Paprika", 1]]},
+    {"q": 1, "u": "Stk", "n": "Rote Chili", "c": "gem", "pl": [["Chili", 1]]},
+    {"q": 1, "u": "Zehe", "n": "Knoblauch", "c": "gem", "pl": [["Knoblauch", 1]]},
+    {"q": 1, "u": "Stk", "n": "Limette", "c": "gem", "pl": [["Limette", 1]]},
+    {"q": 200, "u": "ml", "n": "Kokosmilch", "c": "kon", "pl": [["Kokos", 1]]},
+    {"q": 25, "u": "g", "n": "Sweet-Chili-Sauce", "c": "son"},
+    {"q": 50, "u": "ml", "n": "Sojasauce", "c": "son", "vorrat": true},
+    {"q": 1, "u": "EL", "n": "Erdnussbutter", "c": "son", "pl": [["Erdnuss", 1]]},
+    {"q": 1, "u": "TL", "n": "Zucker", "c": "son", "vorrat": true},
+    {"q": 40, "u": "g", "n": "Erdnüsse (geröstet, gesalzen)", "c": "nus", "pl": [["Erdnuss", 1]]}
+  ],
+  "steps": [
+    {"t": "Reis mit dem abgemessenen Wasser und Salz aufkochen und zugedeckt garen.", "w": "Abgemessenes Wasser und Deckel zu: Der Reis nimmt alles auf und wird locker."},
+    {"t": "Knoblauch hacken, Chili in Ringe schneiden, Limettenschale abreiben.", "w": "Die Limettenschale gibt Aroma ohne zusätzliche Säure."},
+    {"t": "Brokkoli in Röschen, Paprika in Streifen schneiden, bei Pak Choi Strunk und Blätter trennen.", "w": "Der Strunk braucht länger als die Blätter."},
+    {"t": "Kokosmilch, Erdnussbutter, Sojasauce, Sweet-Chili-Sauce und Zucker erhitzen, Limettenabrieb und das halbe Chili unterrühren.", "w": "Limettenschale erst am Ende, Hitze lässt ihr Aroma verfliegen."},
+    {"t": "Knoblauch und Chili kurz anbraten, Brokkoli und Paprika dazugeben.", "w": "Knoblauch nur kurz braten, sonst wird er bitter."},
+    {"t": "Mit etwas Wasser ablöschen und zugedeckt dünsten, Pak-Choi-Strunk dazugeben, die Blätter zuletzt kurz untermischen.", "w": "So bleibt das Gemüse bissfest und die Blätter zerfallen nicht."},
+    {"t": "Reis, Gemüse und Soße anrichten, Erdnüsse darüberstreuen."}
+  ],
+  "up": [
+    {"t": "Tofu knusprig anbraten oder Garnelen dazugeben.", "ing": [{"q": 200, "u": "g", "n": "Tofu", "c": "mil"}]},
+    {"t": "Frischer Koriander und ein Spritzer Limettensaft.", "ing": [{"q": 15, "u": "g", "n": "Koriander", "c": "kra"}, {"q": 1, "u": "Stk", "n": "Limette", "c": "gem"}]},
+    {"t": "Für Gäste: Sesam und Frühlingszwiebelringe obenauf.", "ing": [{"q": 1, "u": "EL", "n": "Sesam", "c": "nus"}, {"q": 2, "u": "Stk", "n": "Frühlingszwiebel", "c": "gem"}]}
+  ],
+  "kcalCard": false,
+  "nut": {"p": 23, "c": 87, "f": 33, "fi": 9},
+  "fam": "gemuese",
+  "tags": ["reis", "asiatisch"]
+},
+{
+  "id": 6,
+  "title": "Green Gazpacho mit Gurke, Paprika, Petersilie & Pistazien",
+  "src": "Jamie Oliver",
+  "diet": "Vegetarisch",
+  "time": 15,
+  "kcal": 275,
+  "extra": "plus Kühlzeit",
+  "ing": [
+    {"q": 70, "u": "g", "n": "Ciabatta", "c": "nud"},
+    {"q": 0.5, "u": "Stk", "n": "Gurke", "c": "gem", "pl": [["Gurke", 1]]},
+    {"q": 1, "u": "Stk", "n": "Grüne Spitzpaprika", "c": "gem", "pl": [["Paprika", 1]]},
+    {"q": 25, "u": "g", "n": "Pistazien", "c": "nus", "note": "ungesalzen", "pl": [["Pistazie", 1]]},
+    {"q": 15, "u": "g", "n": "Petersilie", "c": "kra", "pl": [["Petersilie", 0.25]]},
+    {"q": 1.5, "u": "EL", "n": "Olivenöl", "c": "oel", "note": "plus extra zum Servieren", "vorrat": true},
+    {"q": 1.5, "u": "EL", "n": "Rotweinessig", "c": "oel", "vorrat": true},
+    {"q": 150, "u": "ml", "n": "Wasser (kalt)", "c": "oel", "nobuy": true},
+    {"q": 150, "u": "g", "n": "Eiswürfel", "c": "oel", "nobuy": true},
+    {"q": null, "n": "Salz", "c": "oel", "vorrat": true},
+    {"q": null, "n": "Pfeffer", "c": "oel", "vorrat": true, "pl": [["Pfeffer", 0.25]]}
+  ],
+  "steps": [
+    {"t": "Ein paar dünne Ciabatta-Scheiben toasten, den Rest zerreißen.", "w": "Zerrissenes Brot bindet die Suppe cremig, ganz ohne Sahne."},
+    {"t": "Etwas Gurke, Paprika, Pistazien und Petersilie fürs Topping beiseitelegen.", "w": "Das Topping bringt Biss in eine sonst glatte Suppe."},
+    {"t": "Den Rest mit dem zerrissenen Brot, kaltem Wasser, Olivenöl und Essig pürieren.", "w": "Der Essig hält die Suppe frisch und das Grün lebendig."},
+    {"t": "Eiswürfel zugeben und nochmals cremig-fein mixen.", "w": "Das Eis kühlt sofort und verdünnt; Mixen ohne Wärme erhält die grüne Farbe."},
+    {"t": "Topping fein hacken und mit Olivenöl beträufeln."},
+    {"t": "Suppe mit Topping und getoastetem Ciabatta servieren."}
+  ],
+  "up": [
+    {"t": "Einen Löffel Joghurt oder Frischkäse in die Suppe mixen.", "ing": [{"q": 100, "u": "g", "n": "Naturjoghurt", "c": "mil"}]},
+    {"t": "Eine halbe Avocado mitpürieren für mehr Cremigkeit.", "ing": [{"q": 0.5, "u": "Stk", "n": "Avocado", "c": "gem"}]},
+    {"t": "Für Gäste: gebratene Garnele oder Burrata als Einlage.", "ing": [{"q": 125, "u": "g", "n": "Burrata", "c": "mil"}]}
+  ],
+  "kcalCard": false,
+  "nut": {"p": 7, "c": 25, "f": 17, "fi": 4},
+  "fam": "gemuese",
+  "tags": ["suppe"]
+},
+{
+  "id": 7,
+  "title": "Kichererbsen-Suppe mit Gewürzmischung, Pflaumentomaten & Nudelresten",
+  "src": "Jamie Oliver",
+  "diet": "Vegetarisch",
+  "time": 35,
+  "kcal": 335,
+  "ing": [
+    {"q": 150, "u": "g", "n": "TK-Suppengemüse", "c": "gem", "pl": [["Karotte", 1], ["Sellerie", 1], ["Lauch", 1]]},
+    {"q": 0.5, "u": "TL", "n": "Gewürzmischung", "c": "oel", "vorrat": true, "pl": [["Gewürzmischung", 0.25]]},
+    {"q": 1, "u": "EL", "n": "Olivenöl", "c": "oel", "vorrat": true},
+    {"q": 400, "u": "g", "n": "Kichererbsen", "c": "kon", "note": "1 Dose", "pl": [["Kichererbse", 1]]},
+    {"q": 400, "u": "g", "n": "Geschälte Tomaten", "c": "kon", "note": "1 Dose", "pl": [["Tomate", 1]]},
+    {"q": 100, "u": "g", "n": "Nudelreste", "c": "nud"},
+    {"q": 400, "u": "ml", "n": "Wasser", "c": "oel", "nobuy": true},
+    {"q": null, "n": "Salz", "c": "oel", "vorrat": true},
+    {"q": null, "n": "Pfeffer", "c": "oel", "vorrat": true, "pl": [["Pfeffer", 0.25]]}
+  ],
+  "steps": [
+    {"t": "Das Gemüse in Olivenöl etwa 10 Minuten anbraten.", "w": "Langes Anbraten löst die Süße im Gemüse und gibt der Suppe Tiefe."},
+    {"t": "Gewürzmischung 1 Minute mitrösten.", "w": "Im Öl lösen sich die Aromen der Gewürze erst richtig."},
+    {"t": "Kichererbsen, Tomaten und Wasser dazugeben und aufkochen."},
+    {"t": "Gebrochene Nudeln zugeben, 15–20 Minuten köcheln und dabei einiges zerdrücken.", "w": "Zerdrückte Kichererbsen und Nudelstärke binden die Suppe ohne Sahne."},
+    {"t": "Abschmecken und mit etwas Gewürz und Olivenöl servieren."}
+  ],
+  "up": [
+    {"t": "Ein Spritzer Zitronensaft zum Schluss.", "ing": [{"q": 0.5, "u": "Stk", "n": "Zitrone", "c": "gem"}]},
+    {"t": "Rosmarin mit dem Gemüse anbraten.", "ing": [{"q": 1, "u": "Zweig", "n": "Rosmarin", "c": "kra"}]},
+    {"t": "Für Gäste: Chiliöl und frisch gehobelter Parmesan.", "ing": [{"q": 1, "u": "EL", "n": "Chiliöl", "c": "oel"}, {"q": 30, "u": "g", "n": "Parmesan", "c": "mil"}]}
+  ],
+  "kcalCard": false,
+  "nut": {"p": 14, "c": 47, "f": 10, "fi": 11},
+  "fam": "huelsen",
+  "tags": ["suppe"]
+},
+{
+  "id": 8,
+  "title": "Griechisch-zypriotische Orzo-Pasta mit Tomate, Petersilie & Halloumi",
+  "src": "Jamie Oliver",
+  "diet": "Vegetarisch",
+  "time": 25,
+  "kcal": 595,
+  "ing": [
+    {"q": 600, "u": "g", "n": "Reife Tomaten", "c": "gem", "pl": [["Tomate", 1]]},
+    {"q": 2, "u": "Zehe", "n": "Knoblauch", "c": "gem", "pl": [["Knoblauch", 1]]},
+    {"q": 15, "u": "g", "n": "Petersilie", "c": "kra", "pl": [["Petersilie", 0.25]]},
+    {"q": 200, "u": "g", "n": "Orzo", "c": "nud"},
+    {"q": 40, "u": "g", "n": "Halloumi", "c": "mil"},
+    {"q": null, "n": "Olivenöl", "c": "oel", "vorrat": true},
+    {"q": 500, "u": "ml", "n": "Wasser", "c": "oel", "nobuy": true},
+    {"q": null, "n": "Salz", "c": "oel", "vorrat": true},
+    {"q": null, "n": "Pfeffer", "c": "oel", "vorrat": true, "pl": [["Pfeffer", 0.25]]}
+  ],
+  "steps": [
+    {"t": "Tomaten grob reiben, die Haut bleibt in der Hand.", "w": "Reiben liefert Fruchtfleisch ohne Schale, schneller als Blanchieren."},
+    {"t": "Knoblauch in Olivenöl 2–3 Minuten goldbraun braten.", "w": "Goldbraun ist süß-nussig, dunkler wird Knoblauch bitter."},
+    {"t": "Petersilie dazugeben, einen Teil grob zerrissen für später aufheben.", "w": "Die frische Hälfte bleibt für den Schluss, damit die Farbe nicht kocht."},
+    {"t": "Geriebene Tomaten, Orzo und Wasser dazugeben und aufkochen."},
+    {"t": "Etwa 14 Minuten köcheln und regelmäßig rühren, bis der Orzo gar und die Soße eingedickt ist.", "w": "Rühren löst Stärke aus dem Orzo, dadurch wird die Soße cremig statt klebrig."},
+    {"t": "Abschmecken, Halloumi darüberreiben und mit Petersilie und Olivenöl servieren.", "w": "Fein gerieben schmilzt der Halloumi sofort und würzt salzig."}
+  ],
+  "up": [
+    {"t": "Ein paar Kalamata-Oliven oder Kapern mitköcheln.", "ing": [{"q": 50, "u": "g", "n": "Kalamata-Oliven", "c": "kon"}]},
+    {"t": "Zitronenschale zum Servieren.", "ing": [{"q": 1, "u": "Stk", "n": "Zitrone", "c": "gem"}]},
+    {"t": "Für Gäste: Halloumi in Scheiben knusprig braten und obenauf legen.", "ing": [{"q": 100, "u": "g", "n": "Halloumi", "c": "mil"}]}
+  ],
+  "kcalCard": false,
+  "nut": {"p": 20, "c": 83, "f": 19, "fi": 7},
+  "fam": "tomate",
+  "tags": ["pasta"]
+},
+{
+  "id": 9,
+  "title": "Türkisch inspirierte Pasta mit goldenem Knoblauch-Lamm, cremigem Joghurt & Minze",
+  "src": "Jamie Oliver",
+  "diet": "Fleisch",
+  "time": 25,
+  "kcal": 620,
+  "ing": [
+    {"q": 200, "u": "g", "n": "Lammhack", "c": "fle"},
+    {"q": 2, "u": "Zehe", "n": "Knoblauch", "c": "gem", "pl": [["Knoblauch", 1]]},
+    {"q": 15, "u": "g", "n": "Minze", "c": "kra", "pl": [["Minze", 0.25]]},
+    {"q": 125, "u": "g", "n": "Naturjoghurt", "c": "mil"},
+    {"q": 150, "u": "g", "n": "Röhrennudeln", "c": "nud", "note": "kurz"},
+    {"q": 1, "u": "EL", "n": "Olivenöl", "c": "oel", "vorrat": true},
+    {"q": null, "n": "Rotweinessig", "c": "oel", "vorrat": true},
+    {"q": null, "n": "Salz", "c": "oel", "vorrat": true},
+    {"q": null, "n": "Pfeffer", "c": "oel", "vorrat": true, "pl": [["Pfeffer", 0.25]]}
+  ],
+  "steps": [
+    {"t": "Lammhack in Olivenöl etwa 3 Minuten anbraten.", "w": "Starke Hitze am Anfang, damit das Hack bräunt statt kocht."},
+    {"t": "Eine Knoblauchzehe hacken, mit Essig, Salz und Pfeffer zum Hack geben, 5 Minuten braten und dabei zerdrücken.", "w": "Der Essig löscht ab und macht das Hack würzig-knusprig."},
+    {"t": "Einen Teil der Minze untermischen und die Pfanne warm halten.", "w": "Minze erst am Ende, sonst geht ihre Frische verloren."},
+    {"t": "Nudeln in Salzwasser kochen, etwas Kochwasser aufheben."},
+    {"t": "Die zweite Knoblauchzehe reiben und mit Joghurt und Salz verrühren.", "w": "Roher Knoblauch bleibt frisch-scharf als Gegenspieler zum Lamm."},
+    {"t": "Nudeln abgießen, in die Lamm-Pfanne geben, Joghurt-Knoblauch untermischen und mit Kochwasser lockern.", "w": "Herd aus, sonst flockt der Joghurt aus."},
+    {"t": "Mit der restlichen Minze servieren."}
+  ],
+  "up": [
+    {"t": "Chiliflocken in heißem Öl über den Joghurt träufeln.", "ing": [{"q": 1, "u": "TL", "n": "Chiliflocken", "c": "oel"}]},
+    {"t": "Leichtere Variante: Kichererbsen knusprig anbraten statt Lammhack.", "ing": [{"q": 400, "u": "g", "n": "Kichererbsen", "c": "kon"}]},
+    {"t": "Für Gäste: Granatapfelkerne und Sumach obendrauf.", "ing": [{"q": 1, "u": "Stk", "n": "Granatapfel", "c": "gem"}, {"q": 1, "u": "TL", "n": "Sumach", "c": "oel"}]}
+  ],
+  "kcalCard": false,
+  "nut": {"p": 29, "c": 58, "f": 30, "fi": 3},
+  "fam": "fleisch",
+  "tags": ["pasta"]
+},
+{
+  "id": 10,
+  "title": "Wintergemüse-Gnocchi mit Schwarzkohl & Mascarpone-Gorgonzola-Soße",
+  "src": "Jamie Oliver",
+  "diet": "Vegetarisch",
+  "time": 20,
+  "kcal": 645,
+  "ing": [
+    {"q": 25, "u": "g", "n": "Walnüsse", "c": "nus", "pl": [["Walnuss", 1]]},
+    {"q": 200, "u": "g", "n": "Schwarzkohl", "c": "gem", "note": "Cavolo Nero", "pl": [["Schwarzkohl", 1]]},
+    {"q": 50, "u": "g", "n": "Mascarpone", "c": "mil"},
+    {"q": 50, "u": "g", "n": "Gorgonzola", "c": "mil"},
+    {"q": 400, "u": "g", "n": "Gnocchi", "c": "nud", "note": "Kartoffel"},
+    {"q": null, "n": "Salz", "c": "oel", "vorrat": true},
+    {"q": null, "n": "Pfeffer", "c": "oel", "vorrat": true, "pl": [["Pfeffer", 0.25]]}
+  ],
+  "steps": [
+    {"t": "Walnüsse in einer trockenen Pfanne rösten.", "w": "Rösten holt das Nussaroma heraus, Öl braucht es dafür nicht."},
+    {"t": "Schwarzkohl von den harten Stielen befreien, die Blätter 4 Minuten in Salzwasser blanchieren, das Kochwasser auf dem Herd lassen.", "w": "Die Stiele bleiben auch gekocht zäh, das Wasser nutzt du gleich für die Gnocchi."},
+    {"t": "Zwei Drittel des Kohls mit Mascarpone und etwas Kochwasser pürieren, den Gorgonzola kurz mitmixen und abschmecken.", "w": "Gorgonzola ist salzig, deshalb erst nach dem Mixen würzen."},
+    {"t": "Den restlichen Kohl grob hacken."},
+    {"t": "Gnocchi im selben Wasser garen, bis sie aufsteigen (ca. 3 Minuten), dann abgießen.", "w": "Aufgestiegene Gnocchi sind gar, länger kochen macht sie klebrig."},
+    {"t": "Gnocchi mit Soße und gehacktem Kohl vermischen, mit Gorgonzola und Walnüssen bestreuen, nach Wunsch kurz überbacken.", "w": "Der gehackte Kohl gibt Biss, die cremige Soße umhüllt alles."}
+  ],
+  "up": [
+    {"t": "Dünne Birnenscheiben zum Servieren, die Süße passt zum Gorgonzola.", "ing": [{"q": 1, "u": "Stk", "n": "Birne", "c": "gem"}]},
+    {"t": "Ein Tropfen Honig über den überbackenen Käse.", "ing": [{"q": 1, "u": "TL", "n": "Honig", "c": "son"}]},
+    {"t": "Für Gäste: Salbei in Butter knusprig braten und darüber geben.", "ing": [{"q": 15, "u": "g", "n": "Salbei", "c": "kra"}, {"q": 20, "u": "g", "n": "Butter", "c": "mil"}]}
+  ],
+  "kcalCard": false,
+  "nut": {"p": 19, "c": 73, "f": 28, "fi": 8},
+  "fam": "gemuese",
+  "tags": ["pasta"]
+},
+{
+  "id": 11,
+  "title": "Kichererbsen-Arrabbiata mit Pasta",
+  "src": "HelloFresh",
+  "diet": "Vegetarisch",
+  "time": 15,
+  "kcal": 710,
+  "ing": [
+    {"q": 2, "u": "Zehe", "n": "Knoblauch", "c": "gem", "pl": [["Knoblauch", 1]]},
+    {"q": 1, "u": "Stk", "n": "Rote Chili", "c": "gem", "note": "1–2, nach Schärfe", "pl": [["Chili", 1]]},
+    {"q": 400, "u": "g", "n": "Kirschtomaten", "c": "gem", "pl": [["Tomate", 1]]},
+    {"q": 400, "u": "g", "n": "Kichererbsen", "c": "kon", "note": "1 Dose, abgespült", "pl": [["Kichererbse", 1]]},
+    {"q": 1.5, "u": "EL", "n": "Kapern", "c": "kon", "note": "1–2 EL", "pl": [["Kapern", 0.25]]},
+    {"q": 1, "u": "EL", "n": "Olivenöl", "c": "oel", "vorrat": true},
+    {"q": 200, "u": "g", "n": "Kurze Pasta", "c": "nud", "note": "Penne, Fusilli oder Rigatoni"},
+    {"q": 80, "u": "g", "n": "Rucola", "c": "gem", "pl": [["Rucola", 1]]},
+    {"q": 15, "u": "g", "n": "Basilikum", "c": "kra", "pl": [["Basilikum", 0.25]]},
+    {"q": 50, "u": "g", "n": "Parmesan", "c": "mil"}
+  ],
+  "steps": [
+    {"t": "Pasta in Salzwasser separat kochen, etwas Kochwasser aufheben.", "w": "Separat gekocht bleibt die Soße kräftig und die Pasta bissfest."},
+    {"t": "Knoblauch und Chili in Olivenöl goldgelb anschwitzen.", "w": "Goldgelb reicht, dunkel wird der Knoblauch bitter."},
+    {"t": "Halbierte Kirschtomaten dazugeben und 2 Minuten köcheln.", "w": "Tomaten in der Pfanne zerfallen schnell und bilden die Soße."},
+    {"t": "Kichererbsen und Kapern dazugeben und kurz mitköcheln.", "w": "Kapern sind salzig, daher erst probieren, dann nachsalzen."},
+    {"t": "Den Großteil des Rucolas gehackt unterrühren und mit etwas Kochwasser leicht eindicken.", "w": "Rucola fällt zusammen und gibt der Soße eine pfeffrige Note."},
+    {"t": "Pasta unterheben und mit Kochwasser cremig machen.", "w": "Die Nudelstärke bindet die Soße am Nudelkorn."},
+    {"t": "Mit restlichem Rucola, gezupftem Basilikum, Chili und reichlich Parmesan bestreuen, mit Olivenöl beträufeln."}
+  ],
+  "up": [
+    {"t": "Zitronensaft und -abrieb zum Schluss.", "ing": [{"q": 1, "u": "Stk", "n": "Zitrone", "c": "gem"}]},
+    {"t": "Ein Löffel Oliventapenade in die Soße.", "ing": [{"q": 2, "u": "EL", "n": "Oliventapenade", "c": "kon"}]},
+    {"t": "Erbsen mit den Kichererbsen mitköcheln.", "ing": [{"q": 100, "u": "g", "n": "TK-Erbsen", "c": "tkf"}]},
+    {"t": "Extra frische Tomaten, roh obendrauf.", "ing": [{"q": 150, "u": "g", "n": "Kirschtomaten", "c": "gem"}]},
+    {"t": "Getrocknete Tomaten klein geschnitten mitbraten.", "ing": [{"q": 40, "u": "g", "n": "Getrocknete Tomaten", "c": "kon"}]},
+    {"t": "Geröstete Pinienkerne obendrauf.", "ing": [{"q": 20, "u": "g", "n": "Pinienkerne", "c": "nus"}]},
+    {"t": "Burrata oder Ricotta auf die Pasta setzen.", "ing": [{"q": 125, "u": "g", "n": "Burrata", "c": "mil"}]}
+  ],
+  "kcalCard": false,
+  "nut": {"p": 34, "c": 100, "f": 18, "fi": 13},
+  "fam": "huelsen",
+  "tags": ["pasta"]
+}
+]

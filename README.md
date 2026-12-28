@@ -13,11 +13,6 @@ Unser Kochbuch als App: https://andreasschempp.github.io/kochbuch/
 
 1. **GitHub Pages:** Settings › Pages › Branch `main`, Ordner `/ (root)`, Save.
 2. **Auf dem Handy:** Seite öffnen und zum Home-Bildschirm hinzufügen.
-3. **Einkaufsliste verbinden:** Dort Mehr › Einladungscode kopieren, im Kochbuch unter Mehr einfügen. Den Code nie ins Repo legen.
-4. **Fotos teilen:** In Firebase unter Firestore › Regeln `'fotos'` ergänzen und veröffentlichen:
+3. **Zutaten:** werden als Text exportiert. Die Verbindung zur Einkaufsliste und geteilte Fotos sind im Code vorbereitet, aber ausgeschaltet (`LINK` in `index.html`).
 
-```
-allow read, write: if room.size() >= 20 && col in ['items', 'favs', 'meta', 'fotos'];
-```
-
-Ohne diese Regel bleiben Fotos auf dem jeweiligen Gerät.
+Favoriten, Fotos, Wochenplan und eigene Ideen liegen nur im Browser des jeweiligen Geräts.

@@ -415,5 +415,50 @@
   "nut": {"p": 34, "c": 100, "f": 18, "fi": 13},
   "fam": "huelsen",
   "tags": ["pasta"]
+},
+{
+  "id": 12,
+  "title": "Spaghetti mit cremiger Paprikasoße",
+  "src": "HelloFresh",
+  "url": "https://www.hellofresh.de/recipes/spaghetti-mit-cremiger-paprikasosse-62285ea6ae0254264d6b7003",
+  "diet": "Vegetarisch",
+  "time": 30,
+  "kcal": 934,
+  "ing": [
+    {"q": 270, "u": "g", "n": "Spaghetti", "c": "nud"},
+    {"q": 2, "u": "Stk", "n": "Rote Spitzpaprika", "c": "gem", "pl": [["Paprika", 1]]},
+    {"q": 1, "u": "Stk", "n": "Schalotte", "c": "gem", "pl": [["Schalotte", 1]]},
+    {"q": 1, "u": "Zehe", "n": "Knoblauch", "c": "gem", "pl": [["Knoblauch", 1]]},
+    {"q": 150, "u": "g", "n": "Frischkäse", "c": "mil"},
+    {"q": 40, "u": "g", "n": "Hartkäse", "c": "mil", "note": "gerieben"},
+    {"q": 20, "u": "g", "n": "Pinienkerne", "c": "nus", "pl": [["Pinienkerne", 1]]},
+    {"q": 10, "u": "g", "n": "Basilikum", "c": "kra", "pl": [["Basilikum", 0.25]]},
+    {"q": 1.5, "u": "TL", "n": "Paprikapulver edelsüß", "c": "oel", "vorrat": true},
+    {"q": 0.5, "u": "TL", "n": "Paprikapulver geräuchert", "c": "oel", "vorrat": true},
+    {"q": 4, "u": "g", "n": "Gemüsebrühe (Pulver)", "c": "oel", "vorrat": true},
+    {"q": 1, "u": "EL", "n": "Olivenöl", "c": "oel", "vorrat": true},
+    {"q": 50, "u": "ml", "n": "Wasser", "c": "oel", "nobuy": true},
+    {"q": null, "n": "Salz", "c": "oel", "vorrat": true},
+    {"q": null, "n": "Pfeffer", "c": "oel", "vorrat": true, "pl": [["Pfeffer", 0.25]]}
+  ],
+  "steps": [
+    {"t": "Paprika entkernen und in 2 cm große Stücke schneiden, Schalotte grob würfeln, Knoblauch halbieren.", "w": "Grob reicht, am Ende wird alles püriert."},
+    {"t": "Pinienkerne in einem großen Topf ohne Fett 1–2 Minuten rösten und herausnehmen.", "w": "Sie enthalten selbst genug Öl und verbrennen schnell, also dabeibleiben."},
+    {"t": "Olivenöl in denselben Topf geben, Paprika, Schalotte und Knoblauch bei mittlerer Hitze 8–10 Minuten braten, bis die Paprika weich ist.", "w": "Weiche, leicht gebräunte Paprika wird süß und lässt sich glatt pürieren. Bei zu viel Hitze wird der Knoblauch bitter."},
+    {"t": "Währenddessen die Spaghetti in Salzwasser 7–8 Minuten bissfest kochen, etwas Kochwasser aufheben.", "w": "In der heißen Soße ziehen sie noch nach."},
+    {"t": "Basilikum in Streifen schneiden.", "w": "Erst kurz vor dem Servieren, sonst wird es dunkel."},
+    {"t": "Gemüse vom Herd nehmen, Wasser, Brühe, Paprikapulver und Frischkäse dazugeben und fein pürieren. Abschmecken.", "w": "Ohne Hitze gerinnt der Frischkäse nicht und das Paprikapulver wird nicht bitter."},
+    {"t": "Spaghetti abgießen und in der Soße schwenken, bei Bedarf mit Kochwasser lockern.", "w": "Die Stärke im Kochwasser macht die Soße geschmeidig."},
+    {"t": "Mit Pinienkernen, Hartkäse und Basilikum bestreuen."}
+  ],
+  "up": [
+    {"t": "Zitronenabrieb und ein Spritzer Saft zum Schluss, das macht die cremige Soße frischer.", "ing": [{"q": 1, "u": "Stk", "n": "Zitrone", "c": "gem"}]},
+    {"t": "Eine Chili mit der Paprika anbraten.", "ing": [{"q": 1, "u": "Stk", "n": "Rote Chili", "c": "gem"}]},
+    {"t": "Für Gäste: Burrata in die Mitte setzen und mit gutem Olivenöl beträufeln.", "ing": [{"q": 125, "u": "g", "n": "Burrata", "c": "mil"}]}
+  ],
+  "kcalCard": true,
+  "nut": {"p": 33, "c": 109, "f": 40, "fi": 8},
+  "fam": "gemuese",
+  "tags": ["pasta"]
 }
 ]

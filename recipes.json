@@ -460,5 +460,52 @@
   "nut": {"p": 33, "c": 109, "f": 40, "fi": 8},
   "fam": "gemuese",
   "tags": ["pasta"]
+},
+{
+  "id": 13,
+  "title": "Paprika-Cashew-Spaghetti",
+  "src": "Eigene Variante",
+  "url": "https://www.hellofresh.de/recipes/spaghetti-mit-cremiger-paprikasosse-62285ea6ae0254264d6b7003",
+  "diet": "Vegetarisch",
+  "time": 35,
+  "kcal": 945,
+  "ing": [
+    {"q": 270, "u": "g", "n": "Spaghetti", "c": "nud"},
+    {"q": 2, "u": "Stk", "n": "Rote Spitzpaprika", "c": "gem", "pl": [["Paprika", 1]]},
+    {"q": 1, "u": "Stk", "n": "Schalotte", "c": "gem", "pl": [["Schalotte", 1]]},
+    {"q": 1, "u": "Zehe", "n": "Knoblauch", "c": "gem", "pl": [["Knoblauch", 1]]},
+    {"q": 60, "u": "g", "n": "Cashews", "c": "nus", "note": "ungesalzen, 40 g Soße, 20 g Crunch", "pl": [["Cashew", 1]]},
+    {"q": 75, "u": "g", "n": "Frischkäse", "c": "mil"},
+    {"q": 40, "u": "g", "n": "Hartkäse", "c": "mil", "note": "gerieben"},
+    {"q": 0.5, "u": "Stk", "n": "Zitrone", "c": "gem", "note": "Saft", "pl": [["Zitrone", 1]]},
+    {"q": 10, "u": "g", "n": "Basilikum", "c": "kra", "pl": [["Basilikum", 0.25]]},
+    {"q": 1.5, "u": "TL", "n": "Paprikapulver edelsüß", "c": "oel", "vorrat": true},
+    {"q": 0.5, "u": "TL", "n": "Paprikapulver geräuchert", "c": "oel", "vorrat": true},
+    {"q": 4, "u": "g", "n": "Gemüsebrühe (Pulver)", "c": "oel", "vorrat": true},
+    {"q": 1, "u": "EL", "n": "Olivenöl", "c": "oel", "vorrat": true},
+    {"q": 100, "u": "ml", "n": "Wasser", "c": "oel", "nobuy": true},
+    {"q": null, "n": "Salz", "c": "oel", "vorrat": true},
+    {"q": null, "n": "Pfeffer", "c": "oel", "vorrat": true, "pl": [["Pfeffer", 0.25]]}
+  ],
+  "steps": [
+    {"t": "Alle Cashews in einem großen Topf ohne Fett bei mittlerer Hitze 3–5 Minuten goldgelb rösten, dabei ständig rühren. Sofort herausnehmen.", "w": "Rösten macht sie nussiger. Im heißen Topf garen sie nach und werden bitter."},
+    {"t": "Ein Drittel der Cashews grob hacken und als Crunch beiseitestellen. Den Rest 15 Minuten in kochend heißem Wasser einweichen.", "w": "Eingeweicht lassen sie sich glatt pürieren, sonst wird die Soße körnig."},
+    {"t": "Paprika entkernen und in 2 cm große Stücke schneiden, Schalotte grob würfeln, Knoblauch halbieren.", "w": "Grob reicht, am Ende wird alles püriert."},
+    {"t": "Olivenöl in denselben Topf geben, Paprika, Schalotte und Knoblauch bei mittlerer Hitze 8–10 Minuten braten, bis die Paprika weich ist.", "w": "Weiche, leicht gebräunte Paprika wird süß. Bei zu viel Hitze wird der Knoblauch bitter."},
+    {"t": "Währenddessen die Spaghetti in Salzwasser 7–8 Minuten bissfest kochen, etwas Kochwasser aufheben.", "w": "In der heißen Soße ziehen sie noch nach."},
+    {"t": "Topf vom Herd nehmen. Cashews abgießen und mit frischem Wasser, Brühe, Paprikapulver und Frischkäse zum Gemüse geben, fein pürieren.", "w": "Ohne Hitze gerinnt der Frischkäse nicht. Cashews binden stark, deshalb mehr Wasser als im Original."},
+    {"t": "Mit Zitronensaft, Salz und Pfeffer abschmecken.", "w": "Die Säure gleicht den kleineren Frischkäse-Anteil und die milden Cashews aus."},
+    {"t": "Spaghetti abgießen und in der Soße schwenken, bei Bedarf mit Kochwasser lockern.", "w": "Die Stärke im Kochwasser macht die Soße geschmeidig."},
+    {"t": "Mit Cashew-Crunch, Hartkäse und Basilikum in Streifen bestreuen.", "w": "Den Crunch erst jetzt, sonst weicht er durch."}
+  ],
+  "up": [
+    {"t": "Zitronenabrieb zum Servieren.", "ing": [{"q": 0.5, "u": "Stk", "n": "Zitrone", "c": "gem"}]},
+    {"t": "Eine Chili mit der Paprika anbraten.", "ing": [{"q": 1, "u": "Stk", "n": "Rote Chili", "c": "gem"}]},
+    {"t": "Extra cremig: die vollen 150 g Frischkäse wie im Original, knapp 100 kcal mehr pro Portion.", "ing": [{"q": 75, "u": "g", "n": "Frischkäse", "c": "mil"}]}
+  ],
+  "kcalCard": false,
+  "nut": {"p": 35, "c": 115, "f": 38, "fi": 9},
+  "fam": "gemuese",
+  "tags": ["pasta"]
 }
 ]

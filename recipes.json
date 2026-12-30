@@ -157,40 +157,43 @@
   "src": "HelloFresh",
   "diet": "Vegetarisch",
   "time": 35,
-  "kcal": 750,
+  "kcal": 818,
   "ing": [
     {"q": 150, "u": "g", "n": "Basmatireis", "c": "nud"},
     {"q": 300, "u": "ml", "n": "Wasser", "c": "oel", "nobuy": true},
+    {"q": 1, "n": "Olivenöl", "c": "oel", "u": "EL", "vorrat": true},
     {"q": null, "n": "Salz", "c": "oel", "vorrat": true},
     {"q": 1, "u": "Stk", "n": "Brokkoli", "c": "gem", "pl": [["Brokkoli", 1]]},
-    {"q": 1, "u": "Stk", "n": "Baby Pak Choi", "c": "gem", "pl": [["Pak Choi", 1]]},
+    {"q": 2, "u": "Stk", "n": "Baby Pak Choi", "c": "gem", "pl": [["Pak Choi", 1]]},
     {"q": 1, "u": "Stk", "n": "Spitzpaprika", "c": "gem", "pl": [["Paprika", 1]]},
     {"q": 1, "u": "Stk", "n": "Rote Chili", "c": "gem", "pl": [["Chili", 1]]},
     {"q": 1, "u": "Zehe", "n": "Knoblauch", "c": "gem", "pl": [["Knoblauch", 1]]},
     {"q": 1, "u": "Stk", "n": "Limette", "c": "gem", "pl": [["Limette", 1]]},
-    {"q": 200, "u": "ml", "n": "Kokosmilch", "c": "kon", "pl": [["Kokos", 1]]},
+    {"q": 180, "u": "ml", "n": "Kokosmilch", "c": "kon", "pl": [["Kokos", 1]]},
     {"q": 25, "u": "g", "n": "Sweet-Chili-Sauce", "c": "son"},
     {"q": 50, "u": "ml", "n": "Sojasauce", "c": "son", "vorrat": true},
-    {"q": 1, "u": "EL", "n": "Erdnussbutter", "c": "son", "pl": [["Erdnuss", 1]]},
-    {"q": 1, "u": "TL", "n": "Zucker", "c": "son", "vorrat": true},
-    {"q": 40, "u": "g", "n": "Erdnüsse (geröstet, gesalzen)", "c": "nus", "pl": [["Erdnuss", 1]]}
+    {"q": 50, "u": "g", "n": "Erdnussbutter", "c": "son", "pl": [["Erdnuss", 1]]},
+    {"q": 0.25, "u": "TL", "n": "Zucker", "c": "son", "vorrat": true},
+    {"q": 20, "u": "g", "n": "Erdnüsse (geröstet, gesalzen)", "c": "nus", "pl": [["Erdnuss", 1]]}
   ],
   "steps": [
-    {"t": "Reis mit dem abgemessenen Wasser und Salz aufkochen und zugedeckt garen.", "w": "Abgemessenes Wasser und Deckel zu: Der Reis nimmt alles auf und wird locker."},
-    {"t": "Knoblauch hacken, Chili in Ringe schneiden, Limettenschale abreiben.", "w": "Die Limettenschale gibt Aroma ohne zusätzliche Säure."},
-    {"t": "Brokkoli in Röschen, Paprika in Streifen schneiden, bei Pak Choi Strunk und Blätter trennen.", "w": "Der Strunk braucht länger als die Blätter."},
-    {"t": "Kokosmilch, Erdnussbutter, Sojasauce, Sweet-Chili-Sauce und Zucker erhitzen, Limettenabrieb und das halbe Chili unterrühren.", "w": "Limettenschale erst am Ende, Hitze lässt ihr Aroma verfliegen."},
-    {"t": "Knoblauch und Chili kurz anbraten, Brokkoli und Paprika dazugeben.", "w": "Knoblauch nur kurz braten, sonst wird er bitter."},
-    {"t": "Mit etwas Wasser ablöschen und zugedeckt dünsten, Pak-Choi-Strunk dazugeben, die Blätter zuletzt kurz untermischen.", "w": "So bleibt das Gemüse bissfest und die Blätter zerfallen nicht."},
-    {"t": "Reis, Gemüse und Soße anrichten, Erdnüsse darüberstreuen."}
+    {"t": "300 ml Wasser mit ¼ TL Salz aufkochen, Reis zugeben und zugedeckt bei kleiner Hitze 10 Minuten köcheln. Neben dem Herd weitere 10 Minuten ziehen lassen.", "w": "Deckel zu lassen: Der Reis nimmt das Wasser ganz auf und wird locker."},
+    {"t": "Knoblauch hacken, Chili entkernen und in feine Ringe schneiden. 1 TL Limettenschale abreiben, die Limette vierteln.", "w": "Die Kerne tragen viel Schärfe. Wer es scharf mag, lässt sie drin."},
+    {"t": "Brokkoli in Röschen teilen, den Stiel in Scheiben schneiden. Paprika in 2 cm große Stücke, Pak Choi in 2–3 cm große Stücke schneiden, Weiß und Grün trennen.", "w": "Das Weiße braucht länger als die Blätter."},
+    {"t": "Kokosmilch, Erdnussbutter, Sweet-Chili-Sauce, die Hälfte der Sojasauce und den Saft eines Limettenviertels verrühren und 2–3 Minuten einköcheln. Mit einer Prise Zucker und Limettensaft abschmecken.", "w": "Beim Einkochen bindet die Erdnussbutter die Soße. Rühren, sie setzt leicht an."},
+    {"t": "Knoblauch und die Hälfte der Chili in Öl 1–2 Minuten anschwitzen, Brokkoli 1–2 Minuten mitbraten.", "w": "Knoblauch nur kurz, sonst wird er bitter."},
+    {"t": "150 ml Wasser zugeben und zugedeckt 3–4 Minuten dünsten, bis es verdampft ist.", "w": "Der Dampf gart den Brokkoli, ohne dass er verkocht."},
+    {"t": "Paprika, Pak-Choi-Weiß und restliche Sojasauce zugeben und offen 4–5 Minuten braten. Die Blätter erst zum Schluss unterheben.", "w": "So bleibt alles bissfest und die Blätter zerfallen nicht."},
+    {"t": "Reis auflockern, Limettenschale, etwas Limettensaft und nach Geschmack Chili unterheben.", "w": "Schale erst jetzt, Hitze lässt ihr Aroma verfliegen."},
+    {"t": "Reis mit Gemüse und Soße anrichten, gehackte Erdnüsse darüberstreuen."}
   ],
   "up": [
     {"t": "Tofu knusprig anbraten oder Garnelen dazugeben.", "ing": [{"q": 200, "u": "g", "n": "Tofu", "c": "mil"}]},
     {"t": "Frischer Koriander und ein Spritzer Limettensaft.", "ing": [{"q": 15, "u": "g", "n": "Koriander", "c": "kra"}, {"q": 1, "u": "Stk", "n": "Limette", "c": "gem"}]},
     {"t": "Für Gäste: Sesam und Frühlingszwiebelringe obenauf.", "ing": [{"q": 1, "u": "EL", "n": "Sesam", "c": "nus"}, {"q": 2, "u": "Stk", "n": "Frühlingszwiebel", "c": "gem"}]}
   ],
-  "kcalCard": false,
-  "nut": {"p": 23, "c": 87, "f": 33, "fi": 9},
+  "kcalCard": true,
+  "nut": {"p": 27, "c": 81, "f": 42, "fi": 9},
   "fam": "gemuese",
   "tags": ["reis", "asiatisch"]
 },
@@ -629,5 +632,52 @@
   "nut": {"p": 28, "c": 72, "f": 44, "fi": 6},
   "fam": "tomate",
   "tags": ["pasta"]
+},
+{
+  "id": 17,
+  "title": "Bohnenpfanne mit Tortilla-Crunch und Thymianreis",
+  "src": "HelloFresh",
+  "diet": "Vegetarisch",
+  "time": 40,
+  "kcal": 948,
+  "ing": [
+    {"q": 150, "n": "Basmatireis", "c": "nud", "u": "g"},
+    {"q": 400, "n": "Kidneybohnen", "c": "kon", "u": "g", "note": "1 Dose", "pl": [["Kidneybohne", 1]]},
+    {"q": 400, "n": "Stückige Tomaten", "c": "kon", "u": "g", "note": "1 Dose", "pl": [["Tomate", 1]]},
+    {"q": 1, "n": "Rote Paprika", "c": "gem", "u": "Stk", "pl": [["Paprika", 1]]},
+    {"q": 1, "n": "Selleriestange", "c": "gem", "u": "Stk", "pl": [["Sellerie", 1]]},
+    {"q": 1, "n": "Zwiebel", "c": "gem", "u": "Stk", "pl": [["Zwiebel", 1]]},
+    {"q": 1, "n": "Knoblauch", "c": "gem", "u": "Zehe", "pl": [["Knoblauch", 1]]},
+    {"q": 75, "n": "Tortilla-Chips", "c": "kon", "u": "g", "note": "natur"},
+    {"q": 150, "n": "Schmand", "c": "mil", "u": "g"},
+    {"q": 5, "n": "Petersilie", "c": "kra", "u": "g", "pl": [["Petersilie", 0.25]]},
+    {"q": 5, "n": "Thymian", "c": "kra", "u": "g", "note": "einige Zweige", "pl": [["Thymian", 0.25]]},
+    {"q": 8, "n": "Worcestersauce", "c": "son", "u": "ml", "note": "klassisch mit Sardellen, es gibt vegetarische"},
+    {"q": 0.5, "n": "Kreuzkümmel", "c": "oel", "u": "TL", "vorrat": true, "pl": [["Kreuzkümmel", 0.25]]},
+    {"q": 0.5, "n": "Paprikapulver geräuchert", "c": "oel", "u": "TL", "vorrat": true},
+    {"q": 4, "n": "Gemüsebrühe (Pulver)", "c": "oel", "u": "g", "vorrat": true},
+    {"q": 1, "n": "Olivenöl", "c": "oel", "u": "EL", "vorrat": true},
+    {"q": 300, "n": "Wasser", "c": "oel", "u": "ml", "nobuy": true},
+    {"q": null, "n": "Salz", "c": "oel", "vorrat": true},
+    {"q": null, "n": "Pfeffer", "c": "oel", "vorrat": true, "pl": [["Pfeffer", 0.25]]}
+  ],
+  "steps": [
+    {"t": "Wasser salzen, Reis und Thymianzweige zugeben und einmal aufkochen. Zugedeckt bei kleiner Hitze 10 Minuten köcheln, dann neben dem Herd 10 Minuten ruhen lassen.", "w": "Der Thymian zieht ins Wasser und würzt den ganzen Reis."},
+    {"t": "Zwiebel in feine, Paprika in 1 cm dicke Streifen schneiden, Sellerie in 1 cm dicke Scheiben. Bohnen im Sieb abspülen, bis das Wasser klar ist.", "w": "Das Dosenwasser schmeckt metallisch und schäumt."},
+    {"t": "Zwiebel, Paprika und Sellerie in Öl bei starker Hitze 2–3 Minuten anbraten.", "w": "Kurz und heiß gibt Röstaromen, ohne dass das Gemüse Wasser zieht."},
+    {"t": "Die Hälfte des Knoblauchs dazupressen, Kreuzkümmel und Paprikapulver 1 Minute mitbraten, salzen und pfeffern.", "w": "In heißem Öl öffnen sich die Gewürze, länger würden sie bitter."},
+    {"t": "Bohnen, Tomaten, Brühe und Worcestersauce zugeben und zugedeckt bei kleiner Hitze 20–25 Minuten köcheln, bis die Paprika weich und alles cremig ist. Abschmecken.", "w": "Langsam geköchelt geben die Bohnen Stärke ab und binden die Soße."},
+    {"t": "Petersilie hacken. Restlichen Knoblauch in den Schmand pressen, mit Salz und Pfeffer würzen. Tortilla-Chips fein zerbröseln.", "w": "Kalter Schmand gleicht die Würze aus."},
+    {"t": "Thymian entfernen und den Reis auflockern. Mit der Bohnenpfanne anrichten, Tortilla-Brösel, Petersilie und einen Klecks Schmand daraufgeben.", "w": "Die Brösel erst am Tisch, damit sie knusprig bleiben."}
+  ],
+  "up": [
+    {"t": "Limettensaft und -abrieb in den Schmand rühren.", "ing": [{"q": 1, "n": "Limette", "c": "gem", "u": "Stk"}]},
+    {"t": "Leichter: Naturjoghurt statt Schmand und nur 40 g Chips.", "ing": [{"q": 150, "n": "Naturjoghurt", "c": "mil", "u": "g"}]},
+    {"t": "Für Gäste: Avocado in Scheiben und frischer Koriander.", "ing": [{"q": 1, "n": "Avocado", "c": "gem", "u": "Stk"}, {"q": 15, "n": "Koriander", "c": "kra", "u": "g"}]}
+  ],
+  "kcalCard": true,
+  "nut": {"p": 28, "c": 118, "f": 29, "fi": 18},
+  "fam": "huelsen",
+  "tags": ["reis"]
 }
 ]

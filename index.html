@@ -204,6 +204,13 @@ div.upr{cursor:default}
 .hbtn[aria-pressed="true"] .heart{fill:currentColor}
 #fp{scroll-margin-top:76px}
 
+.rate{display:flex;align-items:center;justify-content:space-between;gap:4px 10px;flex-wrap:wrap;border-top:1px solid var(--line);padding-top:8px}
+.stars{display:flex;margin-right:-8px}
+.stars button{width:44px;height:44px;border:0;background:none;padding:0;cursor:pointer;display:grid;place-items:center;color:#c98a1e}
+.star{width:28px;height:28px;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linejoin:round}
+.star.on{fill:#e0a94a}
+.tm .star{width:14px;height:14px;fill:currentColor;stroke:none}
+
 /* Bilder */
 .tile .pic{height:104px;margin:-12px -12px 0;border-radius:13px 13px 0 0;overflow:hidden}
 .pic svg,.pic img{display:block;width:100%;height:100%}
@@ -283,7 +290,7 @@ nav a[aria-current="page"]{color:var(--acc);font-weight:700}
 <script>
 (function(){
 'use strict';
-var VERSION='1.11';
+var VERSION='1.12';
 /* Verbindung zur Einkaufsliste: vorbereitet, aber vorerst ausgeblendet. Auf true setzen, wenn sie drankommt. */
 var LINK=false;
 var EL_URL='https://andreasschempp.github.io/einkaufsliste/';
@@ -310,7 +317,7 @@ var R=[];
 var S={q:'',art:new Set(),time:null,diet:new Set(),extra:new Set(),src:new Set(),sort:'',
   have:new Set(),pick:null,showFilter:false,serv:{},done:{},confirm:'',
   week:load('week',{}),sent:load('sent',{}),target:load('target','list'),
-  conn:load('conn',null),me:load('me',''),pantry:null,ups:load('ups',{}),fam:new Set(),own:load('own',{}),dirty:load('dirty',{}),favs:load('favs',{}),favDirty:load('favDirty',0),exHead:load('exHead',true)};
+  conn:load('conn',null),me:load('me',''),pantry:null,ups:load('ups',{}),fam:new Set(),own:load('own',{}),dirty:load('dirty',{}),favs:load('favs',{}),favDirty:load('favDirty',0),exHead:load('exHead',true),rate:load('rate',{})};
 Object.keys(S.ups).forEach(function(k){S.ups[k]=S.ups[k].map(String)});
 var app=document.getElementById('app'),dlg=document.getElementById('dlg');
 
@@ -366,6 +373,11 @@ function favList(u){return ((S.favs||{})[u||meKey()]||[]).map(String)}
 function isFav(id,u){return favList(u).indexOf(String(id))>=0}
 function favOthers(id){return LINK?Object.keys(S.favs||{}).filter(function(u){return u!==meKey()&&u!=='ich'&&isFav(id,u)}):[]}
 var HEART='<svg class="heart" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21C7 17 3 13.7 3 9.6 3 7 5 5 7.5 5c1.8 0 3.3 1 4.5 2.6C13.2 6 14.7 5 16.5 5 19 5 21 7 21 9.6 21 13.7 17 17 12 21Z"/></svg>';
+var STAR=function(on){return '<svg class="star'+(on?' on':'')+'" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.8l2.8 5.9 6.4.8-4.7 4.4 1.2 6.4L12 17.2l-5.7 3.1 1.2-6.4L2.8 9.5l6.4-.8Z"/></svg>'};
+function rateOf(id){return Number(S.rate[id])||0}
+function setRate(id,n){if(rateOf(id)===n)delete S.rate[id];else S.rate[id]=n;save('rate',S.rate)}
+function vRate(r){var n=rateOf(r.id),b='';for(var k=1;k<=5;k++)b+='<button type="button" data-act="rate" data-v="'+k+'" aria-pressed="'+(n===k)+'" aria-label="'+k+(k===1?' Stern':' Sterne')+'">'+STAR(k<=n)+'</button>';
+  return '<div class="rate"><span class="hint">'+(n?'Deine Bewertung: '+n+' von 5':'Wie hat es geschmeckt?')+'</span><div class="stars" role="group" aria-label="Bewertung">'+b+'</div></div>'}
 function hits(r){var m=mainIng(r);return {hit:m.filter(function(n){return S.have.has(n)}).length,all:m.length}}
 
 /* ---------- Filter ---------- */
@@ -374,6 +386,7 @@ function passBase(r,skipSrc){
   if(S.diet.size&&!S.diet.has(r.diet))return false;
   if(S.fam.size&&!S.fam.has(r.fam))return false;
   if(S.art.size&&!r.tags.some(function(t){return S.art.has(t)}))return false;
+  if(S.extra.has('top')&&rateOf(r.id)<4)return false;
   if(S.extra.has('leicht')&&r.kcal>500)return false;
   if(S.extra.has('pflanzen')&&ppOf(r)<5)return false;
   if(!skipSrc&&S.src.size&&!S.src.has(r.src))return false;
@@ -390,12 +403,13 @@ function passSearch(r){
 function inTitle(r){var t=fold(r.title);return qWords().every(function(x){return t.indexOf(x)>=0})}
 function results(){
   var l=R.filter(function(r){return passBase(r)&&passSearch(r)});
+  if(S.sort==='sterne')l.sort(function(a,b){return rateOf(b.id)-rateOf(a.id)});
   if(S.sort==='zeit')l.sort(function(a,b){return a.time-b.time});
   if(S.sort==='kcal')l.sort(function(a,b){return a.kcal-b.kcal});
   if(S.sort==='pflanzen')l.sort(function(a,b){return ppOf(b)-ppOf(a)});
   if(S.have.size){l=l.filter(function(r){return hits(r).hit>0});l.sort(function(a,b){var x=hits(a),y=hits(b);return y.hit-x.hit||(x.all-x.hit)-(y.all-y.hit)||a.time-b.time})}
   function front(f){l=l.filter(f).concat(l.filter(function(r){return !f(r)}))}
-  front(function(r){return isFav(r.id)});
+  if(!S.sort)front(function(r){return isFav(r.id)});
   if(qWords().length)front(inTitle);
   return l;
 }
@@ -437,7 +451,7 @@ function tile(r){
   var h=S.have.size?hits(r):null;
   var oth=favOthers(r.id),mine=isFav(r.id);
   return '<div class="tcell"><a class="tile fam-'+r.fam+'" href="#rezept-'+r.id+'"><div class="pic">'+picHtml(r)+'</div>'+
-    '<span class="tt">'+esc(r.title)+'</span><span class="tm"><span><b>'+r.time+'</b> Min</span><span>'+r.kcal+' kcal</span><span>'+LEAF+pp(ppOf(r))+'</span>'+(oth.length?'<span>'+HEART+esc(oth.join(', '))+'</span>':'')+(S.week[r.id]?'<span class="tw">Woche</span>':'')+'</span>'+
+    '<span class="tt">'+esc(r.title)+'</span><span class="tm"><span><b>'+r.time+'</b> Min</span><span>'+r.kcal+' kcal</span><span>'+LEAF+pp(ppOf(r))+'</span>'+(rateOf(r.id)?'<span aria-label="'+rateOf(r.id)+' von 5 Sternen">'+STAR(false)+rateOf(r.id)+'</span>':'')+(oth.length?'<span>'+HEART+esc(oth.join(', '))+'</span>':'')+(S.week[r.id]?'<span class="tw">Woche</span>':'')+'</span>'+
     (h?'<span class="th">'+(h.hit===h.all?'Alles da':h.hit+' von '+h.all+' da')+'</span>':'')+'</a>'+
     '<button type="button" class="hbtn" data-act="favt" data-id="'+r.id+'" aria-pressed="'+mine+'" aria-label="Favorit: '+esc(r.title)+'"><span>'+HEART+'</span></button></div>';
 }
@@ -454,8 +468,9 @@ function vFilters(){
     '<div class="lbl">Hauptzutat</div><div class="chips wrap">'+Object.keys(FAM).map(function(f){return chip('fam',f,FAM[f],S.fam.has(f),'fam-'+f)}).join('')+'</div>'+
     '<div class="lbl">Zeit</div><div class="chips wrap">'+chip('time','','Egal',!S.time)+TIMES.map(function(m){return chip('time',m,'≤ '+m+' Min',S.time===m)}).join('')+'</div>'+
     '<div class="lbl">Gesund</div><div class="chips wrap">'+chip('diet','Vegetarisch','Vegetarisch',S.diet.has('Vegetarisch'))+chip('extra','leicht','Leicht · bis 500 kcal',S.extra.has('leicht'))+chip('extra','pflanzen','Pflanzenreich · ab 5 Punkte',S.extra.has('pflanzen'))+'</div>'+
+    '<div class="lbl">Bewertung</div><div class="chips wrap">'+chip('extra','top','Ab 4 Sterne',S.extra.has('top'))+'</div>'+
     '<div class="lbl">Quelle</div><div class="chips wrap">'+srcs.map(function(x){return chip('src',x,x,S.src.has(x))}).join('')+'</div>'+
-    '<div class="lbl">Sortieren</div><div class="chips wrap">'+chip('sort','','Standard',!S.sort)+chip('sort','zeit','Schnellste',S.sort==='zeit')+chip('sort','kcal','Wenigste kcal',S.sort==='kcal')+chip('sort','pflanzen','Meiste Pflanzen',S.sort==='pflanzen')+'</div>'+
+    '<div class="lbl">Sortieren</div><div class="chips wrap">'+chip('sort','','Standard',!S.sort)+chip('sort','sterne','Beste Bewertung',S.sort==='sterne')+chip('sort','zeit','Schnellste',S.sort==='zeit')+chip('sort','kcal','Wenigste kcal',S.sort==='kcal')+chip('sort','pflanzen','Meiste Pflanzen',S.sort==='pflanzen')+'</div>'+
     '<div class="row" style="justify-content:space-between;margin-top:2px">'+(fc?'<button type="button" class="btn sm ghost" data-act="reset">Alle Filter zurücksetzen</button>':'<span></span>')+'<button type="button" class="btn sm ghost" data-act="surprise">Zufallsrezept</button></div><button type="button" class="btn p wide" data-act="totop">'+(n===1?'1 Rezept':n+' Rezepte')+' ansehen</button>'+
     '<details class="havebox" id="haveBox"'+(S.haveOpen||S.have.size?' open':'')+'><summary>Ich habe da'+(S.have.size?' <span class="badge">'+S.have.size+'</span>':'')+'</summary>'+
     '<p class="hint" style="margin:0 0 8px">Rezepte mit den meisten Treffern kommen nach oben. Beim Export bleiben diese Zutaten abgewählt.</p><div class="chips wrap">'+popular().map(function(x){return chip('have',x,x,S.have.has(x))}).join('')+'</div></details>';
@@ -482,7 +497,7 @@ function vDetail(r){
   app.innerHTML='<div class="fam-'+r.fam+'"><a class="back" href="#rezepte" data-act="back">← Zurück</a>'+
     '<header class="dhead"><div class="pic">'+picHtml(r)+'<button type="button" class="btn sm" data-act="fotocam">Foto aufnehmen</button></div><h2>'+esc(r.title)+'</h2><div class="pills"><span>'+FAM[r.fam]+'</span><span>'+r.time+' Min'+(r.extra?' '+esc(r.extra):'')+'</span><span>'+esc(r.src)+'</span>'+r.tags.map(function(t){return '<span>'+ARTL[t]+'</span>'}).join('')+'</div>'+(/^https:\/\//.test(r.url||'')?'<a class="srcl" href="'+esc(r.url)+'" target="_blank" rel="noopener">Originalrezept ansehen</a>':'')+'</header>'+
     '<div class="card"><div class="row" style="justify-content:space-between"><div class="stepper" role="group" aria-label="Portionen"><button type="button" data-act="dec" aria-label="Eine Portion weniger">−</button><output>'+s+(s===1?' Portion':' Portionen')+'</output><button type="button" data-act="inc" aria-label="Eine Portion mehr">+</button></div>'+
-    '<div class="row"><button type="button" class="btn favbtn" data-act="fav" aria-pressed="'+!!fav+'">'+HEART+(fav?'Favorit':'Merken')+'</button><button type="button" class="btn '+(inW?'':'p')+'" data-act="week">'+(inW?'✓ In der Woche':'Zur Woche')+'</button><button type="button" class="btn" data-act="sendone">Zutaten exportieren</button></div></div></div>'+
+    '<div class="row"><button type="button" class="btn favbtn" data-act="fav" aria-pressed="'+!!fav+'">'+HEART+(fav?'Favorit':'Merken')+'</button><button type="button" class="btn '+(inW?'':'p')+'" data-act="week">'+(inW?'✓ In der Woche':'Zur Woche')+'</button><button type="button" class="btn" data-act="sendone">Zutaten exportieren</button></div></div>'+vRate(r)+'</div>'+
     (oth.length?'<p class="hint" style="margin:-4px 0 12px">'+HEART+' Favorit von '+esc(oth.join(', '))+'</p>':'')+
     '<section class="card"><h3>Zutaten</h3><ul class="ing">'+ing+'</ul></section>'+
     '<section class="card"><div class="row" style="justify-content:space-between"><h3>Zubereitung</h3>'+('wakeLock' in navigator?'<button type="button" class="btn sm" data-act="wake" aria-pressed="'+!!wake+'">'+(wake?'Bildschirm bleibt an':'Bildschirm anlassen')+'</button>':'')+'</div>'+
@@ -551,7 +566,7 @@ function vMore(){
     '<section class="card"><h3>Immer im Haus</h3><p class="hint">Diese Zutaten sind beim Export abgewählt und in Rezepten als „im Haus“ markiert. Tippe an, um sie zu ändern.</p>'+
     '<div class="chips wrap">'+names.map(function(n){return '<button type="button" class="chip" data-act="pantry" data-v="'+esc(n)+'" aria-pressed="'+pan.has(n)+'">'+esc(n)+'</button>'}).join('')+'</div>'+
     '<div><button type="button" class="btn sm ghost" data-act="pantryreset">Standard wiederherstellen</button></div></section>'+
-    '<section class="card"><h3>Deine Daten</h3><p class="hint">Favoriten, Fotos, Wochenplan und eigene Ideen liegen nur in diesem Browser auf diesem Gerät. Wer die App sonst noch öffnet, sieht sie nicht und hat eigene.</p></section>'+
+    '<section class="card"><h3>Deine Daten</h3><p class="hint">Favoriten, Bewertungen, Fotos, Wochenplan und eigene Ideen liegen nur in diesem Browser auf diesem Gerät. Wer die App sonst noch öffnet, sieht sie nicht und hat eigene.</p></section>'+
     '<section class="card"><h3>Über die Werte</h3><p class="hint">Kalorien und Nährwerte sind aus den Zutatenmengen mit üblichen Durchschnittswerten berechnet und auf ganze Gramm gerundet. Bei Rezepten mit Kalorienangabe auf der Karte gilt diese Angabe. Öl ohne Mengenangabe ist mit 1 EL pro Portion angesetzt.</p>'+
     '<p class="hint">Pflanzenpunkte: Jede Pflanzenart zählt einmal pro Woche. Gemüse, Obst, Hülsenfrüchte, Nüsse, Samen und Vollkorn 1 Punkt, Kräuter und Gewürze ¼ Punkt. Weiße Pasta und weißer Reis zählen nicht.</p><p class="hint">Version '+VERSION+'</p></section>';
 }
@@ -788,7 +803,8 @@ var DUM={
   13:{v:'t',s:'#e08a4a',i:[['spag','#f0c878',18],['cashew','#f2dcae',9],['flocke','#fff6e0',6],['blatt','#3f7d35',6]]},
   14:{v:'t',s:'#bcd282',i:[['oehr','#f5dfa3',24],['erbse','#6fa53a',12],['nuss','#d9a35c',11],['flocke','#fffdf6',9],['blatt','#2f7a3a',7]]},
   15:{v:'t',s:'#eed3a4',i:[['spinat','#2f6b2c',8],['spaetzle','#f3d283',26],['thalb','#cf3f2b',8],['spinat','#3f7d35',4],['flocke','#fffdf6',6]]},
-  16:{v:'t',s:'#e9c06a',i:[['spaetzle','#f7dc92',30],['thalb','#cf3f2b',8],['klecks','#fffdf6',3],['ring','#5f9e3f',9],['spinat','#3f7d35',7,[-28,6,20]],['spinat','#6b3350',4,[-28,6,16]],['spinat','#6fae4a',4,[-26,4,13]]]}
+  16:{v:'t',s:'#e9c06a',i:[['spaetzle','#f7dc92',30],['thalb','#cf3f2b',8],['klecks','#fffdf6',3],['ring','#5f9e3f',9],['spinat','#3f7d35',7,[-28,6,20]],['spinat','#6b3350',4,[-28,6,16]],['spinat','#6fae4a',4,[-26,4,13]]]},
+  17:{v:'t',s:'#c4512f',i:[['korn','#fffaf0',60,[-34,18,30]],['streifen','#d8382a',7,[14,-8,42]],['bohne','#6d1f2a',14,[14,-8,44]],['ring','#a9cc7a',6,[14,-8,42]],['chip','#f0b93c',16,[12,-10,46]],['klecks','#fffdf6',1,[16,-6,1]],['blatt','#3f7d35',5]]}
 };
 var DUMFAM={
   tomate:{v:'t',s:'#d86a43',i:[['tube','#f4d58a',11],['tom','#d2432f',8],['blatt','#3f7d35',6]]},
@@ -798,6 +814,8 @@ var DUMFAM={
   fleisch:{v:'t',s:'#ecd9b8',i:[['wuerfel','#7d4a2f',16],['blatt','#3f7d35',6],['tom','#d2432f',5]]}
 };
 var SHAPE={
+  bohne:function(c){return '<path d="M-8 1C-8-6 8-6 8 1C8 6 3 4 0 3S-8 6-8 1Z" fill="'+c+'"/><path d="M-4.5-2Q0-4 4-2" fill="none" stroke="#fff6" stroke-width="1.4" stroke-linecap="round"/>'},
+  chip:function(c){return '<path d="M-7 5L0-7L7 4Z" fill="'+c+'" stroke="#a8742a" stroke-opacity=".5" stroke-linejoin="round"/>'},
   oehr:function(c){return '<ellipse rx="10.5" ry="9" fill="'+c+'" stroke="#0002"/><ellipse cx="1" cy="1.2" rx="6" ry="4.8" fill="#b98a3c" opacity=".38"/><path d="M-7-4Q-2-8 4-6.5" fill="none" stroke="#fff8" stroke-width="1.6" stroke-linecap="round"/>'},
   spaetzle:function(c){return '<path d="M-14 1C-9-6-4 5 3-1S11-4 14 2" fill="none" stroke="#a8742a" stroke-opacity=".45" stroke-width="7" stroke-linecap="round"/><path d="M-14 1C-9-6-4 5 3-1S11-4 14 2" fill="none" stroke="'+c+'" stroke-width="5.2" stroke-linecap="round"/>'},
   cashew:function(c){return '<path d="M-9 3.5A9 9 0 0 1 9 3.5A3 3 0 0 1 3.4 4.2A3.6 3.6 0 0 0-3.4 4.2A3 3 0 0 1-9 3.5Z" fill="'+c+'" stroke="#0002"/><path d="M-5.5-.5Q0-5 5-1" fill="none" stroke="#fff7" stroke-width="1.4" stroke-linecap="round"/>'},
@@ -1008,6 +1026,7 @@ document.addEventListener('click',function(e){
   case 'close':dlg.close();break;
   case 'me':S.me=v;save('me',v);[].forEach.call(document.querySelectorAll('[data-act="me"]'),function(x){x.setAttribute('aria-pressed',x.getAttribute('data-v')===v)});
     if(pendingMe){var cb=pendingMe;pendingMe=null;dlg.close();cb()}break;
+  case 'rate':r=curRecipe();if(!r)break;setRate(r.id,Number(v));rerender();var nb=app.querySelector('[data-act="rate"][data-v="'+v+'"]');if(nb)nb.focus({preventScroll:true});break;
   case 'favt':toggleFav(id,cur()!=='favoriten');b.setAttribute('aria-pressed',isFav(id));break;
   case 'share':if(T)doShare();break;
   case 'exall':case 'exnone':if(!T)break;T.items.forEach(function(x){x.on=a==='exall'&&!x.pantry});if(a==='exnone')T.up.forEach(function(x){x.on=false});T.msg='';keepScroll(renderDlg);break;

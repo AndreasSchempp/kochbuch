@@ -112,7 +112,7 @@
   "src": "HelloFresh",
   "diet": "Vegetarisch",
   "time": 40,
-  "kcal": 580,
+  "kcal": 615,
   "ing": [
     {"q": 150, "u": "g", "n": "Basmati-Wildreis-Mischung", "c": "nud", "pl": [["Wildreis", 1]]},
     {"q": 2, "u": "Stk", "n": "Orange", "c": "gem", "pl": [["Orange", 1]]},
@@ -132,21 +132,22 @@
     {"q": null, "n": "Wasser", "c": "oel", "nobuy": true}
   ],
   "steps": [
-    {"t": "Orangenschale abreiben, dann den Saft auspressen.", "w": "Die Aromaöle sitzen in der Schale, abreiben geht bei ganzer Frucht am besten."},
-    {"t": "Wildreis in einer Mischung aus Orangensaft und Wasser 10 Minuten köcheln, dann 10 Minuten zugedeckt ziehen lassen.", "w": "Der Saft gibt Aroma, das Ziehen gart den Reis schonend fertig."},
-    {"t": "Gurke würfeln, Aprikosen und Erdnüsse hacken, Frühlingszwiebeln in Weiß und Grün trennen.", "w": "So kommen Weiß und Grün an unterschiedlicher Stelle ins Gericht."},
-    {"t": "Dressing aus Knoblauch, Ingwer, Sesamöl, Agavendicksaft, Sojasauce, Wasser und Essig anrühren.", "w": "Süß, salzig und sauer im Gleichgewicht trägt den ganzen Reis."},
-    {"t": "Brokkolini anschwitzen, mit etwas Wasser dampfgaren und mit dem Dressing ablöschen.", "w": "Anbraten gibt Röstaromen, Dampf gart durch, ohne zu verkochen."},
-    {"t": "Reis mit Orangenschale, Frühlingszwiebel-Weiß, Gurke, Aprikosen, Erdnüssen und Dressing vermengen."},
-    {"t": "Mit Brokkolini und Frühlingszwiebel-Grün anrichten."}
+    {"t": "Von einer Orange 1 TL Schale fein abreiben, dann beide Orangen auspressen.", "w": "Die Aromaöle sitzen in der Schale, abreiben geht nur an der ganzen Frucht gut."},
+    {"t": "Wildreis kalt abspülen, bis das Wasser klar bleibt.", "w": "Das spült Stärke ab, der Reis klebt später nicht."},
+    {"t": "150 ml Orangensaft mit 150 ml Wasser, etwas Salz und Pfeffer aufkochen. Reis zugedeckt bei kleiner Hitze 10 Minuten köcheln, dann neben dem Herd mindestens 10 Minuten ziehen lassen.", "w": "Der Saft gibt Aroma, das Ziehen gart den Reis schonend fertig."},
+    {"t": "Gurke längs vierteln, Kerne entfernen und klein würfeln. Aprikosen und Erdnüsse hacken, Frühlingszwiebeln in Ringe schneiden, Weiß und Grün trennen.", "w": "Die Kerne würden den Salat verwässern."},
+    {"t": "Knoblauch und Ingwer fein reiben, mit Sojasauce, der Hälfte des Sesamöls, Agavendicksaft, 2 EL Orangensaft, 2 EL Wasser und 1 EL Essig verrühren. Kräftig pfeffern.", "w": "Süß, salzig und sauer im Gleichgewicht trägt den ganzen Reis."},
+    {"t": "Brokkolini im restlichen Sesamöl 1 Minute anbraten, 100 ml Wasser zugeben und 2–3 Minuten kochen, bis es verdampft ist. Mit 2 EL Dressing glasieren.", "w": "Anbraten gibt Röstaromen, der Dampf gart durch, ohne zu verkochen."},
+    {"t": "Orangenschale nach und nach und das Frühlingszwiebel-Weiß unter den Reis rühren. Gurke, Aprikosen, Erdnüsse und 3 EL Dressing untermengen.", "w": "Orangenschale ist kräftig, also zwischendurch probieren."},
+    {"t": "Mit Brokkolini und Frühlingszwiebel-Grün anrichten, restliches Dressing dazu reichen."}
   ],
   "up": [
     {"t": "Zerbröselten Feta oder Ziegenfrischkäse darüber.", "ing": [{"q": 80, "u": "g", "n": "Feta", "c": "mil"}]},
     {"t": "Frische Minze oder Koriander am Schluss.", "ing": [{"q": 15, "u": "g", "n": "Minze", "c": "kra"}]},
     {"t": "Für Gäste: Granatapfelkerne für Farbe und Säure.", "ing": [{"q": 1, "u": "Stk", "n": "Granatapfel", "c": "gem"}]}
   ],
-  "kcalCard": false,
-  "nut": {"p": 18, "c": 88, "f": 16, "fi": 9},
+  "kcalCard": true,
+  "nut": {"p": 17, "c": 97, "f": 17, "fi": 9},
   "fam": "gemuese",
   "tags": ["reis", "asiatisch"]
 },
@@ -506,6 +507,127 @@
   "kcalCard": false,
   "nut": {"p": 35, "c": 115, "f": 38, "fi": 9},
   "fam": "gemuese",
+  "tags": ["pasta"]
+},
+{
+  "id": 14,
+  "title": "Orecchiette mit Erbsen-Joghurt-Sauce",
+  "src": "REWE",
+  "diet": "Vegetarisch",
+  "time": 20,
+  "kcal": 806,
+  "ing": [
+    {"q": 250, "n": "Orecchiette", "c": "nud", "u": "g"},
+    {"q": 110, "n": "TK-Erbsen", "c": "tkf", "u": "g", "pl": [["Erbse", 1]]},
+    {"q": 125, "n": "Griechischer Joghurt", "c": "mil", "u": "g"},
+    {"q": 75, "n": "Feta", "c": "mil", "u": "g", "note": "50 g Sauce, 25 g Topping"},
+    {"q": 0.5, "n": "Zitrone", "c": "gem", "u": "Stk", "note": "Bio, Schale", "pl": [["Zitrone", 1]]},
+    {"q": 0.5, "n": "Knoblauch", "c": "gem", "u": "Zehe", "pl": [["Knoblauch", 1]]},
+    {"q": 8, "n": "Minze", "c": "kra", "u": "g", "pl": [["Minze", 0.25]]},
+    {"q": 25, "n": "Pinienkerne", "c": "nus", "u": "g", "pl": [["Pinienkerne", 1]]},
+    {"q": 1, "n": "Olivenöl", "c": "oel", "u": "EL", "vorrat": true},
+    {"q": null, "n": "Salz", "c": "oel", "vorrat": true},
+    {"q": null, "n": "Pfeffer", "c": "oel", "vorrat": true, "pl": [["Pfeffer", 0.25]]}
+  ],
+  "steps": [
+    {"t": "Erbsen auftauen lassen, am schnellsten in einem Sieb unter warmem Wasser.", "w": "Gefroren würden sie die Sauce auskühlen und sich schlecht pürieren lassen."},
+    {"t": "Orecchiette in Salzwasser nach Packungsangabe kochen."},
+    {"t": "Pinienkerne in einer Pfanne ohne Fett goldgelb rösten und herausnehmen.", "w": "Sie verbrennen schnell, also dabeibleiben."},
+    {"t": "Zitronenschale abreiben, Minzblätter abzupfen.", "w": "Nur das Gelbe abreiben, das Weiße ist bitter."},
+    {"t": "Joghurt, zwei Drittel vom Feta, Erbsen, Knoblauch und Olivenöl pürieren. Mit Zitronenschale, Salz und Pfeffer kräftig würzen.", "w": "Die Nudeln nehmen viel Würze weg. Der Feta ist schon salzig, also erst probieren."},
+    {"t": "Nudeln abgießen und dabei eine Kelle Kochwasser auffangen. Neben dem Herd Sauce und Kochwasser unterrühren.", "w": "Bei starker Hitze flockt der Joghurt aus."},
+    {"t": "Mit Pinienkernen, zerbröseltem Feta und Minze anrichten."}
+  ],
+  "up": [
+    {"t": "Einen Spritzer Zitronensaft zum Schluss, die halbe Frucht ist ohnehin da.", "ing": []},
+    {"t": "Eine Handvoll ganze Erbsen in die Sauce geben, das bringt Biss.", "ing": [{"q": 50, "n": "TK-Erbsen", "c": "tkf", "u": "g"}]},
+    {"t": "Für Gäste: gebratene Zucchini und etwas Chiliöl dazu.", "ing": [{"q": 1, "n": "Zucchini", "c": "gem", "u": "Stk"}, {"q": 1, "n": "Chiliöl", "c": "oel", "u": "EL"}]}
+  ],
+  "kcalCard": true,
+  "nut": {"p": 31, "c": 110, "f": 29, "fi": 10},
+  "fam": "gemuese",
+  "tags": ["pasta"]
+},
+{
+  "id": 15,
+  "title": "Tomaten-Spätzle mit Spinat",
+  "src": "REWE",
+  "diet": "Vegetarisch",
+  "time": 25,
+  "kcal": 570,
+  "ing": [
+    {"q": 250, "n": "Eierspätzle", "c": "nud", "u": "g", "note": "Kühlregal, gern Dinkel"},
+    {"q": 200, "n": "Kirschtomaten", "c": "gem", "u": "g", "pl": [["Tomate", 1]]},
+    {"q": 50, "n": "Babyspinat", "c": "gem", "u": "g", "pl": [["Spinat", 1]]},
+    {"q": 1, "n": "Zwiebel", "c": "gem", "u": "Stk", "pl": [["Zwiebel", 1]]},
+    {"q": 0.5, "n": "Knoblauch", "c": "gem", "u": "Zehe", "pl": [["Knoblauch", 1]]},
+    {"q": 100, "n": "Schmand", "c": "mil", "u": "g"},
+    {"q": 15, "n": "Parmesan", "c": "mil", "u": "g", "note": "gerieben"},
+    {"q": 2, "n": "Olivenöl", "c": "oel", "u": "EL", "vorrat": true},
+    {"q": 0.25, "n": "Zucker", "c": "son", "u": "TL", "vorrat": true},
+    {"q": null, "n": "Salz", "c": "oel", "vorrat": true},
+    {"q": null, "n": "Pfeffer", "c": "oel", "vorrat": true, "pl": [["Pfeffer", 0.25]]}
+  ],
+  "steps": [
+    {"t": "Zwiebel in Streifen, Knoblauch in Scheiben schneiden, Tomaten halbieren. Spinat waschen und trocken schütteln.", "w": "Nasser Spinat verwässert die Sauce."},
+    {"t": "Spätzle nach Packungsangabe in Salzwasser garen."},
+    {"t": "Zwiebel und Knoblauch in Olivenöl glasig braten.", "w": "Glasig heißt süß und mild, braun würde der Knoblauch bitter."},
+    {"t": "Drei Viertel der Tomaten kurz mitbraten, mit Salz, Pfeffer und Zucker würzen.", "w": "Nur kurz, damit sie saftig bleiben. Der Zucker rundet die Säure ab."},
+    {"t": "Schmand und Parmesan unterrühren.", "w": "Bei kleiner Hitze bleibt die Sauce glatt."},
+    {"t": "Spätzle abgießen und mit dem Spinat unterheben, bis er leicht zusammenfällt.", "w": "Die Restwärme reicht, so bleibt der Spinat grün."},
+    {"t": "Abschmecken und die restlichen rohen Tomaten darübergeben.", "w": "Sie bringen Frische in die cremige Pfanne."}
+  ],
+  "up": [
+    {"t": "Zitronenabrieb über den Spinat reiben.", "ing": [{"q": 0.5, "n": "Zitrone", "c": "gem", "u": "Stk"}]},
+    {"t": "Doppelte Menge Spinat, er fällt stark zusammen.", "ing": [{"q": 50, "n": "Babyspinat", "c": "gem", "u": "g"}]},
+    {"t": "Für Gäste: Röstzwiebeln und frisches Basilikum obendrauf.", "ing": [{"q": 30, "n": "Röstzwiebeln", "c": "kon", "u": "g"}, {"q": 15, "n": "Basilikum", "c": "kra", "u": "g"}]}
+  ],
+  "kcalCard": true,
+  "nut": {"p": 18, "c": 54, "f": 33, "fi": 5},
+  "fam": "tomate",
+  "tags": ["pasta"]
+},
+{
+  "id": 16,
+  "title": "Spätzle-Pfanne mit Mozzarella und Senfsoße",
+  "src": "HelloFresh",
+  "diet": "Vegetarisch",
+  "time": 25,
+  "kcal": 824,
+  "ing": [
+    {"q": 400, "n": "Eierspätzle", "c": "nud", "u": "g", "note": "Kühlregal"},
+    {"q": 250, "n": "Kirschtomaten", "c": "gem", "u": "g", "pl": [["Tomate", 1]]},
+    {"q": 125, "n": "Mozzarella", "c": "mil", "u": "g"},
+    {"q": 100, "n": "Sahnejoghurt", "c": "mil", "u": "g"},
+    {"q": 2, "n": "Frühlingszwiebel", "c": "gem", "u": "Stk", "pl": [["Frühlingszwiebel", 1]]},
+    {"q": 50, "n": "Blattsalatmischung", "c": "gem", "u": "g", "pl": [["Blattsalat", 1]]},
+    {"q": 1, "n": "Senf", "c": "son", "u": "EL", "note": "mittelscharf", "vorrat": true},
+    {"q": 0.5, "n": "Agavendicksaft", "c": "son", "u": "TL", "vorrat": true},
+    {"q": 4, "n": "Gemüsebrühe (Pulver)", "c": "oel", "u": "g", "vorrat": true},
+    {"q": 1, "n": "Butter", "c": "mil", "u": "EL", "vorrat": true},
+    {"q": 3, "n": "Olivenöl", "c": "oel", "u": "EL", "vorrat": true},
+    {"q": 1, "n": "Weißweinessig", "c": "oel", "u": "TL", "vorrat": true},
+    {"q": 50, "n": "Wasser", "c": "oel", "u": "ml", "nobuy": true},
+    {"q": null, "n": "Salz", "c": "oel", "vorrat": true},
+    {"q": null, "n": "Pfeffer", "c": "oel", "vorrat": true, "pl": [["Pfeffer", 0.25]]}
+  ],
+  "steps": [
+    {"t": "1 EL Öl und die Butter in einer großen Pfanne erhitzen, Spätzle darin 7–8 Minuten goldbraun braten, nur ab und zu wenden.", "w": "Butter gibt Geschmack, Öl verhindert, dass sie verbrennt. Ohne Rühren entsteht die Kruste."},
+    {"t": "Tomaten halbieren, Mozzarella klein schneiden. Das Weiße der Frühlingszwiebeln in 2 cm große Stücke, das Grün in feine Ringe schneiden.", "w": "Das Weiße wird mitgebraten, das Grün bleibt frisch."},
+    {"t": "Wasser, Joghurt bis auf 1 EL, Senf, Agavendicksaft und Brühe verrühren, mit Salz und Pfeffer würzen.", "w": "Der Rest Joghurt kommt ins Salatdressing."},
+    {"t": "Frühlingszwiebel-Weiß, Tomaten und 1 EL Öl zu den Spätzle geben und 1–2 Minuten mitbraten.", "w": "Nur kurz, damit die Tomaten nicht zerfallen."},
+    {"t": "Soße unterrühren und den Herd ausschalten. Mozzarella untermischen und zugedeckt 2–3 Minuten stehen lassen.", "w": "Die Restwärme schmilzt den Käse, ohne dass der Joghurt gerinnt."},
+    {"t": "Restlichen Joghurt mit 1 EL Öl, Essig, Salz und Pfeffer verrühren und den Salat unterheben.", "w": "Erst kurz vor dem Essen, sonst fällt der Salat zusammen."},
+    {"t": "Spätzle einmal durchrühren, mit Frühlingszwiebel-Grün bestreuen und den Salat daneben anrichten."}
+  ],
+  "up": [
+    {"t": "Etwas Zitronenabrieb und -saft in die Soße.", "ing": [{"q": 0.5, "n": "Zitrone", "c": "gem", "u": "Stk"}]},
+    {"t": "Leichter: 300 g Spätzle und dafür mehr Tomaten.", "ing": [{"q": 150, "n": "Kirschtomaten", "c": "gem", "u": "g"}]},
+    {"t": "Für Gäste: Champignons kräftig anbraten und unterheben.", "ing": [{"q": 200, "n": "Champignons", "c": "gem", "u": "g"}]}
+  ],
+  "kcalCard": true,
+  "nut": {"p": 28, "c": 72, "f": 44, "fi": 6},
+  "fam": "tomate",
   "tags": ["pasta"]
 }
 ]

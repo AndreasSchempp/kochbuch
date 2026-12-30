@@ -283,7 +283,7 @@ nav a[aria-current="page"]{color:var(--acc);font-weight:700}
 <script>
 (function(){
 'use strict';
-var VERSION='1.9';
+var VERSION='1.10';
 /* Verbindung zur Einkaufsliste: vorbereitet, aber vorerst ausgeblendet. Auf true setzen, wenn sie drankommt. */
 var LINK=false;
 var EL_URL='https://andreasschempp.github.io/einkaufsliste/';
@@ -299,8 +299,8 @@ var TIMES=[15,20,30];
 var ELCATS={obst:['Obst & Gemüse','🥬'],brot:['Brot & Backwaren','🥖'],kuehl:['Kühlregal','🧀'],fleisch:['Fleisch & Fisch','🥩'],vorrat:['Vorrat & Kochen','🥫'],suess:['Frühstück & Süßes','🍫'],getr:['Getränke','🧃'],drog:['Drogerie','🧴'],haus:['Haushalt','🧽'],tk:['Tiefkühl','🧊'],sonst:['Sonstiges','🛒']};
 var ORDER=['obst','brot','kuehl','fleisch','vorrat','suess','getr','drog','haus','tk','sonst'];
 var CMAP={tkf:'tk',gem:'obst',kra:'obst',mil:'kuehl',fle:'fleisch',nud:'vorrat',kon:'vorrat',nus:'vorrat',oel:'vorrat',son:'vorrat'};
-var COVR={'Ciabatta':'brot','Gnocchi':'kuehl','TK-Suppengemüse':'tk'};
-var PLURAL={'Orange':'Orangen','Zitrone':'Zitronen','Limette':'Limetten','Gurke':'Gurken','Frühlingszwiebel':'Frühlingszwiebeln','Rote Chili':'Rote Chilis','Schalotte':'Schalotten'};
+var COVR={'Ciabatta':'brot','Gnocchi':'kuehl','Eierspätzle':'kuehl','TK-Suppengemüse':'tk'};
+var PLURAL={'Orange':'Orangen','Zitrone':'Zitronen','Limette':'Limetten','Gurke':'Gurken','Frühlingszwiebel':'Frühlingszwiebeln','Rote Chili':'Rote Chilis','Schalotte':'Schalotten','Zwiebel':'Zwiebeln'};
 
 /* ---------- Speicher ---------- */
 function load(k,d){try{var v=localStorage.getItem('kb.'+k);return v?JSON.parse(v):d}catch(e){return d}}
@@ -785,7 +785,10 @@ var DUM={
   10:{v:'t',s:'#7f9f4f',i:[['gnocchi','#f3dc9c',14],['blatt','#23502b',8],['nuss','#a5713f',8],['flocke','#fbf6e4',5]]},
   11:{v:'t',s:'#dd8250',i:[['tube','#f4d58a',11],['kicher','#ecc98a',10],['tom','#d2432f',7],['blatt','#3f7d35',7],['flocke','#fff3d6',5]]},
   12:{v:'t',s:'#de7338',i:[['spag','#f0c878',18],['nuss','#f3ddb0',11],['flocke','#fff6e0',9],['blatt','#3f7d35',7]]},
-  13:{v:'t',s:'#e08a4a',i:[['spag','#f0c878',18],['halb','#e3b877',8],['nuss','#c98f4e',12],['flocke','#fff6e0',5],['blatt','#3f7d35',6]]}
+  13:{v:'t',s:'#e08a4a',i:[['spag','#f0c878',18],['halb','#e3b877',8],['nuss','#c98f4e',12],['flocke','#fff6e0',5],['blatt','#3f7d35',6]]},
+  14:{v:'t',s:'#c3d68c',i:[['gnocchi','#f3d999',14],['kicher','#7fae45',9],['nuss','#e3b877',9],['flocke','#fffaf0',7],['blatt','#3f7d35',6]]},
+  15:{v:'t',s:'#f0d9b4',i:[['streifen','#ecc674',22],['tom','#d2432f',8],['blatt','#2f6b2c',9],['flocke','#fffaf0',5]]},
+  16:{v:'t',s:'#efcf86',i:[['streifen','#f3d38a',22],['tom','#d2432f',8],['flocke','#fffdf6',9],['ring','#6fae4a',8],['blatt','#3f7d35',5]]}
 };
 var DUMFAM={
   tomate:{v:'t',s:'#d86a43',i:[['tube','#f4d58a',11],['tom','#d2432f',8],['blatt','#3f7d35',6]]},

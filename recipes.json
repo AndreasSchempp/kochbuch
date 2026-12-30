@@ -195,7 +195,8 @@
   "kcalCard": true,
   "nut": {"p": 27, "c": 81, "f": 42, "fi": 9},
   "fam": "gemuese",
-  "tags": ["reis", "asiatisch"]
+  "tags": ["reis", "asiatisch"],
+  "url": "https://hellofresh.de/recipecards/card/64ca2c31981f3e834c0792d7.pdf"
 },
 {
   "id": 6,
@@ -549,7 +550,8 @@
   "kcalCard": true,
   "nut": {"p": 31, "c": 110, "f": 29, "fi": 10},
   "fam": "gemuese",
-  "tags": ["pasta"]
+  "tags": ["pasta"],
+  "url": "https://www.rewe.de/rezepte/pasta-erbsen-joghurt-sosse/"
 },
 {
   "id": 15,
@@ -588,7 +590,8 @@
   "kcalCard": true,
   "nut": {"p": 18, "c": 54, "f": 33, "fi": 5},
   "fam": "tomate",
-  "tags": ["pasta"]
+  "tags": ["pasta"],
+  "url": "https://www.rewe.de/rezepte/tomaten-spaetzle/"
 },
 {
   "id": 16,
@@ -631,7 +634,8 @@
   "kcalCard": true,
   "nut": {"p": 28, "c": 72, "f": 44, "fi": 6},
   "fam": "tomate",
-  "tags": ["pasta"]
+  "tags": ["pasta"],
+  "url": "https://hellofresh.de/recipecards/card/63e9e0667e26a9cd9d005993.pdf"
 },
 {
   "id": 17,
